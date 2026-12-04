@@ -30,6 +30,7 @@ class HRIDatasetSeries(DCATDatasetSeries):
             "$ontology": [
                 "https://www.w3.org/TR/vocab-dcat-3/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs",
             ],
             "$namespace": str(DCAT),
             "$IRI": DCATv3.DatasetSeries,
@@ -45,8 +46,9 @@ class HRIDatasetSeries(DCATDatasetSeries):
             "rdf_type": "uri",
         },
     )
-    contact_point: List[Union[AnyHttpUrl, VCard]] = Field(
-        description="Relevant contact information for the cataloged resource.",
+    contact_point: Optional[List[Union[AnyHttpUrl, VCard]]] = Field(
+        default=None,
+        description="Relevant contact information for the catalogued resource.",
         json_schema_extra={
             "rdf_term": DCAT.contactPoint,
             "rdf_type": "uri",
@@ -62,7 +64,7 @@ class HRIDatasetSeries(DCATDatasetSeries):
     )
     publisher: Optional[Union[AnyHttpUrl, Agent]] = Field(
         default=None,
-        description="The entity responsible for making the resource available.",
+        description="An entity responsible for making the resource available.",
         json_schema_extra={
             "rdf_term": DCTERMS.publisher,
             "rdf_type": "uri",

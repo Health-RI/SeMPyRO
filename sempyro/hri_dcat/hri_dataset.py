@@ -23,9 +23,11 @@ from sempyro.dcat import DCATDataset, AccessRights, DCATDistribution, DCATDatase
 from sempyro.dqv import QualityCertificate
 from sempyro.adms import Identifier
 from sempyro.hri_dcat.hri_agent import HRIAgent
+from sempyro.hri_dcat.hri_provenancestatement import HRIProvenanceStatement
+from sempyro.hri_dcat.hri_tablegroup import HRITableGroup
 from sempyro.hri_dcat.hri_vcard import HRIVCard
 from sempyro.hri_dcat.vocabularies import DatasetTheme, DatasetStatus
-from sempyro.namespaces import DCATv3, DCATAPv3, HEALTHDCATAP, DPV, ADMS, DQV
+from sempyro.namespaces import DCATv3, DCATAPv3, HEALTHDCATAP, DPV, ADMS, DQV, EDAM, HRI, SCHEMA
 from sempyro.time import PeriodOfTime
 from sempyro.utils.validator_functions import convert_to_literal
 
@@ -36,6 +38,7 @@ class HRIDataset(DCATDataset):
             "$ontology": [
                 "https://www.w3.org/TR/vocab-dcat-3/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs",
             ],
             "$namespace": str(DCAT),
             "$IRI": DCAT.Dataset,
@@ -70,7 +73,7 @@ class HRIDataset(DCATDataset):
     )
 
     contact_point: Union[AnyHttpUrl, HRIVCard] = Field(
-        description="Relevant contact information for the cataloged resource.",
+        description="Relevant contact information for the catalogued resource.",
         json_schema_extra={
             "rdf_term": DCAT.contactPoint,
             "rdf_type": "uri",
@@ -79,7 +82,7 @@ class HRIDataset(DCATDataset):
 
     code_values: Optional[List[AnyHttpUrl]] = Field(
         default=None,
-        description="Coding systems in use (ex: ICD-10-CM, DGRs, SNOMED=CT, ...)",
+        description="Health classifications and their codes associated with the dataset",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.hasCodeValues,
             "rdf_type": "uri",
@@ -88,7 +91,7 @@ class HRIDataset(DCATDataset):
 
     coding_system: Optional[List[AnyHttpUrl]] = Field(
         default=None,
-        description="Health classifications and their codes associated with the dataset",
+        description="Coding systems in use (e.g. ICD-10-CM, DGRs, SNOMED CT, ...)",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.hasCodingSystem,
             "rdf_type": "uri",
@@ -105,7 +108,7 @@ class HRIDataset(DCATDataset):
     )
 
     creator: List[Union[AnyHttpUrl, HRIAgent]] = Field(
-        description="The entity responsible for producing the resource.",
+        description="An entity responsible for making the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.creator,
             "rdf_type": "uri",
@@ -132,7 +135,7 @@ class HRIDataset(DCATDataset):
     # Frequency uses another vocabulary then the DCAT Dataset.
     frequency: Optional[AnyHttpUrl] = Field(
         default=None,
-        description="The frequency at which a dataset is published.",
+        description="The frequency with which items are added to a collection.",
         json_schema_extra={
             "rdf_term": DCTERMS.accrualPeriodicity,
             "rdf_type": "uri",
@@ -177,7 +180,7 @@ class HRIDataset(DCATDataset):
 
     maximum_typical_age: Optional[Union[int, LiteralField]] = Field(
         default=None,
-        description="Maximum typical age of the population within the dataset.",
+        description="Maximum typical age of the population within the dataset",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.maxTypicalAge,
             "rdf_type": "xsd:nonNegativeInteger",
@@ -213,7 +216,7 @@ class HRIDataset(DCATDataset):
 
     other_identifier: Optional[List[Identifier]] = Field(
         default=None,
-        description="Links a resource to an adms:Identifier class. Examples for secondary identifiers are MAST/ADS, DataCite, DOI, EZID or W3ID (if not used for the original identifier).",
+        description="Links a resource to an adms:Identifier class.",
         json_schema_extra={
             "rdf_term": ADMS.identifier,
             "rdf_type": "uri",
@@ -276,7 +279,7 @@ class HRIDataset(DCATDataset):
 
     retention_period: Optional[PeriodOfTime] = Field(
         default=None,
-        description="A temporal period which the dataset is available for secondary use.",
+        description="A temporal period during which the dataset is available for secondary use.",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.retentionPeriod,
             "rdf_type": DCTERMS.PeriodOfTime,
@@ -346,6 +349,83 @@ class HRIDataset(DCATDataset):
             "rdf_type": "rdfs_literal",
         },
     )
+
+    alternative: Optional[List[LiteralField]] = Field(
+        description="An alternative name for the dataset.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": DCTERMS.alternative,
+            "rdf_type": "rdfs_literal",
+        },
+    )
+
+    landingPage: Optional[List[AnyHttpUrl]] = Field(
+        description="A web page that provides access to the Dataset, its Distributions and/or additional information.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": DCAT.landingPage,
+            "rdf_type": "uri",
+        },
+    )
+
+    provenance: Optional[List[Union[HRIProvenanceStatement, AnyHttpUrl]]] = Field(
+        description="A statement about the lineage of a Dataset.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": DCTERMS.provenance,
+            "rdf_type": "uri",
+        },
+    )
+
+    hasVariables: Optional[List[Union[HRITableGroup, AnyHttpUrl]]] = Field(
+        description="Links the Dataset to a CSVW TableGroup that provides a machine-readable description of the data "
+                    "variables.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": HEALTHDCATAP.hasVariables,
+            "rdf_type": "uri",
+        },
+    )
+
+    hasTopic: Optional[List[AnyHttpUrl]] = Field(
+        description="In this context, the definition should be considered as: The data domain(s) present in the "
+                    "Dataset.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": EDAM.has_topic,
+            "rdf_type": "uri",
+        },
+    )
+
+    measurementTechnique: Optional[List[AnyHttpUrl]] = Field(
+        description="A technique, method or technology used in a Dataset.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": SCHEMA.measurementTechnique,
+            "rdf_type": "uri",
+        },
+    )
+
+    healthConditionOfInterest: Optional[List[AnyHttpUrl]] = Field(
+        description="Relates a dataset to a SNOMED CT, ICD-10, ICD-11, or ORPHAcode concept representing a disease, "
+                    "disorder, or other clinical condition that the dataset concerns as a whole.",
+        default=None,
+        json_schema_extra={
+            "rdf_term": HRI.healthConditionOfInterest,
+            "rdf_type": "uri",
+        },
+    )
+
+    anatomicalLocationCovered: Optional[List[AnyHttpUrl]] = Field(
+         description="Relates a dataset to an anatomical class that is Anatomical structure (SNOMED CT 91723000) or "
+                     "one of its subclasses, describing anatomical coverage of the dataset as a whole at metadata or "
+                     "catalogue level.",
+         default=None,
+         json_schema_extra={
+             "rdf_term": HRI.anatomicalLocationCovered,
+             "rdf_type": "uri",
+         },
+     )
 
     _validate_literal_fields: ClassVar[Set[str]] = DCATDataset._validate_literal_fields | {
         "keyword",
