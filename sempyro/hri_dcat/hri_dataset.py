@@ -350,21 +350,12 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    alternative: Optional[List[LiteralField]] = Field(
+    alternative: Optional[List[Union[str, LiteralField]]] = Field(
         description="An alternative name for the dataset.",
         default=None,
         json_schema_extra={
             "rdf_term": DCTERMS.alternative,
             "rdf_type": "rdfs_literal",
-        },
-    )
-
-    landingPage: Optional[List[AnyHttpUrl]] = Field(
-        description="A web page that provides access to the Dataset, its Distributions and/or additional information.",
-        default=None,
-        json_schema_extra={
-            "rdf_term": DCAT.landingPage,
-            "rdf_type": "uri",
         },
     )
 
