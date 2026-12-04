@@ -44,6 +44,7 @@ class HEALTHDCATAP(DefinedNamespace):
     analytics: URIRef
     hasCodeValues: URIRef
     hasCodingSystem: URIRef
+    hasVariables: URIRef
     hdab: URIRef
     healthCategory: URIRef
     healthTheme: URIRef
