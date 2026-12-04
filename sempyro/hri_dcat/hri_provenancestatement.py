@@ -35,8 +35,9 @@ class HRIProvenanceStatement(RDFModel):
     )
 
     label: List[Union[str, LiteralField]] = Field(
-        description="A textual statement describing the provenance of the Dataset, including information about "
-        "its origin, history, or activities involved in its creation or modification.",
+        description="In this context, the definition should be considered as: A textual statement describing the "
+                    "provenance of the Dataset, including information about its origin, history, or activities "
+                    "involved in its creation or modification.",
         json_schema_extra={
             "rdf_term": RDFS.label,
             "rdf_type": "rdfs_literal",
