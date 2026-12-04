@@ -368,7 +368,7 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    hasVariables: Optional[List[Union[HRITableGroup, AnyHttpUrl]]] = Field(
+    has_variables: Optional[List[Union[HRITableGroup, AnyHttpUrl]]] = Field(
         description="Links the Dataset to a CSVW TableGroup that provides a machine-readable description of the data "
                     "variables.",
         default=None,
@@ -378,7 +378,7 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    hasTopic: Optional[List[AnyHttpUrl]] = Field(
+    has_topic: Optional[List[AnyHttpUrl]] = Field(
         description="In this context, the definition should be considered as: The data domain(s) present in the "
                     "Dataset.",
         default=None,
@@ -388,7 +388,7 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    measurementTechnique: Optional[List[AnyHttpUrl]] = Field(
+    measurement_technique: Optional[List[AnyHttpUrl]] = Field(
         description="A technique, method or technology used in a Dataset.",
         default=None,
         json_schema_extra={
@@ -397,7 +397,7 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    healthConditionOfInterest: Optional[List[AnyHttpUrl]] = Field(
+    health_condition_of_interest: Optional[List[AnyHttpUrl]] = Field(
         description="Relates a dataset to a SNOMED CT, ICD-10, ICD-11, or ORPHAcode concept representing a disease, "
                     "disorder, or other clinical condition that the dataset concerns as a whole.",
         default=None,
@@ -407,7 +407,7 @@ class HRIDataset(DCATDataset):
         },
     )
 
-    anatomicalLocationCovered: Optional[List[AnyHttpUrl]] = Field(
+    anatomical_location_covered: Optional[List[AnyHttpUrl]] = Field(
          description="Relates a dataset to an anatomical class that is Anatomical structure (SNOMED CT 91723000) or "
                      "one of its subclasses, describing anatomical coverage of the dataset as a whole at metadata or "
                      "catalogue level.",

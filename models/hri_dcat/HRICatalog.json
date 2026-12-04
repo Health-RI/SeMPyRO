@@ -7919,7 +7919,14 @@
           "anyOf": [
             {
               "items": {
-                "$ref": "#/$defs/LiteralField"
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "$ref": "#/$defs/LiteralField"
+                  }
+                ]
               },
               "type": "array"
             },
@@ -7932,26 +7939,6 @@
           "rdf_term": "http://purl.org/dc/terms/alternative",
           "rdf_type": "rdfs_literal",
           "title": "Alternative"
-        },
-        "landingPage": {
-          "anyOf": [
-            {
-              "items": {
-                "format": "uri",
-                "minLength": 1,
-                "type": "string"
-              },
-              "type": "array"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "description": "A web page that provides access to the Dataset, its Distributions and/or additional information.",
-          "rdf_term": "http://www.w3.org/ns/dcat#landingPage",
-          "rdf_type": "uri",
-          "title": "Landingpage"
         },
         "provenance": {
           "anyOf": [
@@ -7980,7 +7967,7 @@
           "rdf_type": "uri",
           "title": "Provenance"
         },
-        "hasVariables": {
+        "has_variables": {
           "anyOf": [
             {
               "items": {
@@ -8005,9 +7992,9 @@
           "description": "Links the Dataset to a CSVW TableGroup that provides a machine-readable description of the data variables.",
           "rdf_term": "http://healthdataportal.eu/ns/health#hasVariables",
           "rdf_type": "uri",
-          "title": "Hasvariables"
+          "title": "Has Variables"
         },
-        "hasTopic": {
+        "has_topic": {
           "anyOf": [
             {
               "items": {
@@ -8025,9 +8012,9 @@
           "description": "In this context, the definition should be considered as: The data domain(s) present in the Dataset.",
           "rdf_term": "http://edamontology.org/has_topic",
           "rdf_type": "uri",
-          "title": "Hastopic"
+          "title": "Has Topic"
         },
-        "measurementTechnique": {
+        "measurement_technique": {
           "anyOf": [
             {
               "items": {
@@ -8045,9 +8032,9 @@
           "description": "A technique, method or technology used in a Dataset.",
           "rdf_term": "https://schema.org/measurementTechnique",
           "rdf_type": "uri",
-          "title": "Measurementtechnique"
+          "title": "Measurement Technique"
         },
-        "healthConditionOfInterest": {
+        "health_condition_of_interest": {
           "anyOf": [
             {
               "items": {
@@ -8065,9 +8052,9 @@
           "description": "Relates a dataset to a SNOMED CT, ICD-10, ICD-11, or ORPHAcode concept representing a disease, disorder, or other clinical condition that the dataset concerns as a whole.",
           "rdf_term": "https://w3id.org/health-ri/metadata-vocabulary#healthConditionOfInterest",
           "rdf_type": "uri",
-          "title": "Healthconditionofinterest"
+          "title": "Health Condition Of Interest"
         },
-        "anatomicalLocationCovered": {
+        "anatomical_location_covered": {
           "anyOf": [
             {
               "items": {
@@ -8085,7 +8072,7 @@
           "description": "Relates a dataset to an anatomical class that is Anatomical structure (SNOMED CT 91723000) or one of its subclasses, describing anatomical coverage of the dataset as a whole at metadata or catalogue level.",
           "rdf_term": "https://w3id.org/health-ri/metadata-vocabulary#anatomicalLocationCovered",
           "rdf_type": "uri",
-          "title": "Anatomicallocationcovered"
+          "title": "Anatomical Location Covered"
         }
       },
       "required": [

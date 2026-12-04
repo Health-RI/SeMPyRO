@@ -4086,7 +4086,9 @@ $defs:
       alternative:
         anyOf:
         - items:
-            $ref: '#/$defs/LiteralField'
+            anyOf:
+            - type: string
+            - $ref: '#/$defs/LiteralField'
           type: array
         - type: 'null'
         default:
@@ -4094,20 +4096,6 @@ $defs:
         rdf_term: http://purl.org/dc/terms/alternative
         rdf_type: rdfs_literal
         title: Alternative
-      landingPage:
-        anyOf:
-        - items:
-            format: uri
-            minLength: 1
-            type: string
-          type: array
-        - type: 'null'
-        default:
-        description: A web page that provides access to the Dataset, its 
-          Distributions and/or additional information.
-        rdf_term: http://www.w3.org/ns/dcat#landingPage
-        rdf_type: uri
-        title: Landingpage
       provenance:
         anyOf:
         - items:
@@ -4123,7 +4111,7 @@ $defs:
         rdf_term: http://purl.org/dc/terms/provenance
         rdf_type: uri
         title: Provenance
-      hasVariables:
+      has_variables:
         anyOf:
         - items:
             anyOf:
@@ -4138,8 +4126,8 @@ $defs:
           machine-readable description of the data variables.
         rdf_term: http://healthdataportal.eu/ns/health#hasVariables
         rdf_type: uri
-        title: Hasvariables
-      hasTopic:
+        title: Has Variables
+      has_topic:
         anyOf:
         - items:
             format: uri
@@ -4152,8 +4140,8 @@ $defs:
           data domain(s) present in the Dataset.'
         rdf_term: http://edamontology.org/has_topic
         rdf_type: uri
-        title: Hastopic
-      measurementTechnique:
+        title: Has Topic
+      measurement_technique:
         anyOf:
         - items:
             format: uri
@@ -4165,8 +4153,8 @@ $defs:
         description: A technique, method or technology used in a Dataset.
         rdf_term: https://schema.org/measurementTechnique
         rdf_type: uri
-        title: Measurementtechnique
-      healthConditionOfInterest:
+        title: Measurement Technique
+      health_condition_of_interest:
         anyOf:
         - items:
             format: uri
@@ -4181,8 +4169,8 @@ $defs:
         rdf_term: 
           https://w3id.org/health-ri/metadata-vocabulary#healthConditionOfInterest
         rdf_type: uri
-        title: Healthconditionofinterest
-      anatomicalLocationCovered:
+        title: Health Condition Of Interest
+      anatomical_location_covered:
         anyOf:
         - items:
             format: uri
@@ -4198,7 +4186,7 @@ $defs:
         rdf_term: 
           https://w3id.org/health-ri/metadata-vocabulary#anatomicalLocationCovered
         rdf_type: uri
-        title: Anatomicallocationcovered
+        title: Anatomical Location Covered
     required:
     - access_rights
     - contact_point
