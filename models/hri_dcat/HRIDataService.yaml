@@ -3168,6 +3168,7 @@ $defs:
     $ontology:
     - https://xmlns.com/foaf/spec/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: foaf
     additionalProperties: false
     properties:
@@ -3193,10 +3194,10 @@ $defs:
         title: Identifier
         type: array
       mbox:
-        description: 'A email address via which contact can be made. This property
+        description: 'An email address via which contact can be made. This property
           SHOULD be used to provide the email address of the Agent, specified using
-          fully qualified mailto: URI scheme [RFC6068].The email SHOULD be used to
-          establish a communication channel to the agent.'
+          the fully qualified mailto: URI scheme defined in RFC 6068. The email SHOULD
+          be used to establish a communication channel to the agent.'
         format: uri
         minLength: 1
         rdf_term: http://xmlns.com/foaf/0.1/mbox
@@ -3265,12 +3266,80 @@ $defs:
     - homepage
     title: HRIAgent
     type: object
+  HRIColumn:
+    $IRI: http://www.w3.org/ns/csvw#Column
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      name:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: A technical name given to the Variable as it appears in the
+          CSV file.
+        rdf_term: http://www.w3.org/ns/csvw#name
+        rdf_type: rdfs_literal
+        title: Name
+      title:
+        description: A human-readable name given to the Variable.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://www.w3.org/ns/csvw#title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+      description:
+        description: Variable description.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/description
+        rdf_type: rdfs_literal
+        title: Description
+        type: array
+      datatype:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: Specifies the expected datatype of the values in the 
+          column.
+        rdf_term: http://www.w3.org/ns/csvw#datatype
+        rdf_type: rdfs_literal
+        title: Datatype
+      property_url:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: 'null'
+        default:
+        description: A URI template used to define the RDF predicate associated 
+          with the values in the column, relative to each row.
+        rdf_term: http://www.w3.org/ns/csvw#propertyUrl
+        rdf_type: uri
+        title: Property Url
+    required:
+    - name
+    - title
+    - description
+    - datatype
+    title: HRIColumn
+    type: object
   HRIDataset:
     $IRI: http://www.w3.org/ns/dcat#Dataset
     $namespace: http://www.w3.org/ns/dcat#
     $ontology:
     - https://www.w3.org/TR/vocab-dcat-3/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: dcat
     additionalProperties: false
     properties:
@@ -3300,12 +3369,12 @@ $defs:
           minLength: 1
           type: string
         - $ref: '#/$defs/HRIVCard'
-        description: Relevant contact information for the cataloged resource.
+        description: Relevant contact information for the catalogued resource.
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
       creator:
-        description: The entity responsible for producing the resource.
+        description: An entity responsible for making the resource.
         items:
           anyOf:
           - format: uri
@@ -3720,7 +3789,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The frequency at which a dataset is published.
+        description: The frequency with which items are added to a collection.
         rdf_term: http://purl.org/dc/terms/accrualPeriodicity
         rdf_type: uri
         title: Frequency
@@ -3794,9 +3863,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Links a resource to an adms:Identifier class. Examples for 
-          secondary identifiers are MAST/ADS, DataCite, DOI, EZID or W3ID (if 
-          not used for the original identifier).
+        description: Links a resource to an adms:Identifier class.
         rdf_term: http://www.w3.org/ns/adms#identifier
         rdf_type: uri
         title: Other Identifier
@@ -3824,7 +3891,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: 'Coding systems in use (ex: ICD-10-CM, DGRs, SNOMED=CT, ...)'
+        description: Health classifications and their codes associated with the 
+          dataset
         rdf_term: http://healthdataportal.eu/ns/health#hasCodeValues
         rdf_type: uri
         title: Code Values
@@ -3837,8 +3905,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Health classifications and their codes associated with the 
-          dataset
+        description: Coding systems in use (e.g. ICD-10-CM, DGRs, SNOMED CT, 
+          ...)
         rdf_term: http://healthdataportal.eu/ns/health#hasCodingSystem
         rdf_type: uri
         title: Coding System
@@ -3887,7 +3955,7 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
-        description: Maximum typical age of the population within the dataset.
+        description: Maximum typical age of the population within the dataset
         rdf_term: http://healthdataportal.eu/ns/health#maxTypicalAge
         rdf_type: xsd:nonNegativeInteger
         title: Maximum Typical Age
@@ -3980,7 +4048,7 @@ $defs:
         - $ref: '#/$defs/PeriodOfTime'
         - type: 'null'
         default:
-        description: A temporal period which the dataset is available for 
+        description: A temporal period during which the dataset is available for
           secondary use.
         rdf_term: http://healthdataportal.eu/ns/health#retentionPeriod
         rdf_type: http://purl.org/dc/terms/PeriodOfTime
@@ -4015,6 +4083,122 @@ $defs:
         rdf_term: http://purl.org/dc/terms/source
         rdf_type: uri
         title: Source
+      alternative:
+        anyOf:
+        - items:
+            $ref: '#/$defs/LiteralField'
+          type: array
+        - type: 'null'
+        default:
+        description: An alternative name for the dataset.
+        rdf_term: http://purl.org/dc/terms/alternative
+        rdf_type: rdfs_literal
+        title: Alternative
+      landingPage:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: A web page that provides access to the Dataset, its 
+          Distributions and/or additional information.
+        rdf_term: http://www.w3.org/ns/dcat#landingPage
+        rdf_type: uri
+        title: Landingpage
+      provenance:
+        anyOf:
+        - items:
+            anyOf:
+            - $ref: '#/$defs/HRIProvenanceStatement'
+            - format: uri
+              minLength: 1
+              type: string
+          type: array
+        - type: 'null'
+        default:
+        description: A statement about the lineage of a Dataset.
+        rdf_term: http://purl.org/dc/terms/provenance
+        rdf_type: uri
+        title: Provenance
+      hasVariables:
+        anyOf:
+        - items:
+            anyOf:
+            - $ref: '#/$defs/HRITableGroup'
+            - format: uri
+              minLength: 1
+              type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Links the Dataset to a CSVW TableGroup that provides a 
+          machine-readable description of the data variables.
+        rdf_term: http://healthdataportal.eu/ns/health#hasVariables
+        rdf_type: uri
+        title: Hasvariables
+      hasTopic:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: 'In this context, the definition should be considered as: The
+          data domain(s) present in the Dataset.'
+        rdf_term: http://edamontology.org/has_topic
+        rdf_type: uri
+        title: Hastopic
+      measurementTechnique:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: A technique, method or technology used in a Dataset.
+        rdf_term: https://schema.org/measurementTechnique
+        rdf_type: uri
+        title: Measurementtechnique
+      healthConditionOfInterest:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Relates a dataset to a SNOMED CT, ICD-10, ICD-11, or 
+          ORPHAcode concept representing a disease, disorder, or other clinical 
+          condition that the dataset concerns as a whole.
+        rdf_term: 
+          https://w3id.org/health-ri/metadata-vocabulary#healthConditionOfInterest
+        rdf_type: uri
+        title: Healthconditionofinterest
+      anatomicalLocationCovered:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Relates a dataset to an anatomical class that is Anatomical
+          structure (SNOMED CT 91723000) or one of its subclasses, describing 
+          anatomical coverage of the dataset as a whole at metadata or catalogue
+          level.
+        rdf_term: 
+          https://w3id.org/health-ri/metadata-vocabulary#anatomicalLocationCovered
+        rdf_type: uri
+        title: Anatomicallocationcovered
     required:
     - access_rights
     - contact_point
@@ -4028,12 +4212,138 @@ $defs:
     - applicable_legislation
     title: HRIDataset
     type: object
+  HRIProvenanceStatement:
+    $IRI: http://purl.org/dc/terms/ProvenanceStatement
+    $namespace: http://purl.org/dc/terms/
+    $ontology:
+    - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: dct
+    additionalProperties: false
+    properties:
+      label:
+        description: 'In this context, the definition should be considered as: A textual
+          statement describing the provenance of the Dataset, including information
+          about its origin, history, or activities involved in its creation or modification.'
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://www.w3.org/2000/01/rdf-schema#label
+        rdf_type: rdfs_literal
+        title: Label
+        type: array
+    required:
+    - label
+    title: HRIProvenanceStatement
+    type: object
+  HRITable:
+    $IRI: http://www.w3.org/ns/csvw#Table
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      url:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: 'null'
+        default:
+        description: The URL of the CSV file to which this table refers.
+        rdf_term: http://www.w3.org/ns/csvw#url
+        rdf_type: uri
+        title: Url
+      title:
+        description: Table title.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+      keyword:
+        anyOf:
+        - items:
+            anyOf:
+            - type: string
+            - $ref: '#/$defs/LiteralField'
+          type: array
+        - type: 'null'
+        default:
+        description: A keyword or tag describing the table.
+        rdf_term: http://www.w3.org/ns/dcat#keyword
+        rdf_type: rdfs_literal
+        title: Keyword
+      column:
+        description: A variable (column) defines metadata about one field in the
+          CSV file.
+        items:
+          anyOf:
+          - format: uri
+            minLength: 1
+            type: string
+          - $ref: '#/$defs/HRIColumn'
+        rdf_term: http://www.w3.org/ns/csvw#column
+        rdf_type: uri
+        title: Column
+        type: array
+    required:
+    - title
+    - column
+    title: HRITable
+    type: object
+  HRITableGroup:
+    $IRI: http://www.w3.org/ns/csvw#TableGroup
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      table:
+        description: A table is a single CSV file within a CSVW Table Group.
+        items:
+          anyOf:
+          - format: uri
+            minLength: 1
+            type: string
+          - $ref: '#/$defs/HRITable'
+        rdf_term: http://www.w3.org/ns/csvw#table
+        rdf_type: uri
+        title: Table
+        type: array
+      title:
+        description: Table group title.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+    required:
+    - table
+    - title
+    title: HRITableGroup
+    type: object
   HRIVCard:
     $IRI: http://www.w3.org/2006/vcard/ns#Kind
     $namespace: http://www.w3.org/2006/vcard/ns#
     $ontology:
     - https://www.w3.org/TR/vcard-rdf/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: v
     additionalProperties: false
     description: "The vCard class is equivalent to the new Kind class, which is the
@@ -4053,6 +4363,8 @@ $defs:
         anyOf:
         - type: string
         - $ref: '#/$defs/LiteralField'
+        - type: 'null'
+        default:
         description: The formatted text corresponding to the name of the object.
         rdf_term: http://www.w3.org/2006/vcard/ns#fn
         rdf_type: rdfs_literal
@@ -4077,14 +4389,13 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A webpage that either allows to make contact (e.g. a 
-          webform) or provides information on how to get in touch.
+        description: To specify a uniform resource locator associated with the 
+          object.
         rdf_term: http://www.w3.org/2006/vcard/ns#hasURL
         rdf_type: uri
         title: Contact Page
     required:
     - hasEmail
-    - formatted_name
     title: HRIVCard
     type: object
   Identifier:
@@ -4798,7 +5109,9 @@ $defs:
     title: VCard
     type: object
 $namespace: http://www.w3.org/ns/dcat#
-$ontology: https://www.w3.org/TR/vocab-dcat-3/
+$ontology:
+- https://www.w3.org/TR/vocab-dcat-3/
+- https://w3id.org/health-ri/metadata/docs
 $prefix: dcat
 additionalProperties: false
 description: A collection of operations that provides access to one or more 
@@ -4806,8 +5119,8 @@ description: A collection of operations that provides access to one or more
 properties:
   access_rights:
     $ref: '#/$defs/AccessRights'
-    description: Information about who access the resource or an indication of 
-      its security status.
+    description: Information about who can access the resource or an indication 
+      of its security status.
     rdf_term: http://purl.org/dc/terms/accessRights
     rdf_type: uri
   conforms_to:
@@ -4828,7 +5141,7 @@ properties:
       minLength: 1
       type: string
     - $ref: '#/$defs/HRIVCard'
-    description: Relevant contact information for the cataloged resource.
+    description: Relevant contact information for the catalogued resource.
     rdf_term: http://www.w3.org/ns/dcat#contactPoint
     rdf_type: uri
     title: Contact Point
@@ -5002,7 +5315,7 @@ properties:
       minLength: 1
       type: string
     - $ref: '#/$defs/HRIAgent'
-    description: The entity responsible for making the resource available.
+    description: An entity responsible for making the resource available.
     rdf_term: http://purl.org/dc/terms/publisher
     rdf_type: uri
     title: Publisher
@@ -5225,8 +5538,8 @@ properties:
     rdf_type: uri
     title: Geographical Coverage
   endpoint_description:
-    description: A description of the services available via the end-points, 
-      including their operations, parameters etc.
+    description: A description of the services available via the endpoints, 
+      including their operations, parameters, etc.
     format: uri
     minLength: 1
     rdf_term: http://www.w3.org/ns/dcat#endpointDescription
