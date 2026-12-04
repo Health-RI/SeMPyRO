@@ -1,0 +1,81 @@
+# Excerpt of https://github.com/Health-RI/health-ri-metadata/blob/v2.1.0/tests/testdata/knownGood.ttl
+# (ProvenanceStatement, TableGroup, Table and Column nodes only)
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+
+<internalURI:provenanceStatement1>
+    a                                   dct:ProvenanceStatement ;
+    rdfs:label                          "Test data was created manually for each property of the Health-RI core model"@en ,
+                                        "Testdata is handmatig aangemaakt voor elke eigenschap van het Health-RI kernmodel"@nl .
+
+<internalURI:provenanceStatement2>
+    a                                   dct:ProvenanceStatement ;
+    rdfs:label                          "A second, different provenance statement for the test dataset"@en .
+
+<internalURI:tableGroup1>
+        a                              csvw:TableGroup ;
+        csvw:table                     <internalURI:table1> ,
+                                       <internalURI:table2> ;
+        dct:title                      "My table group"@en ,
+                                       "Mijn tabelgroep"@nl .
+
+<internalURI:tableGroup2>
+        a                              csvw:TableGroup ;
+        csvw:table                     <internalURI:table3> ;
+        dct:title                      "My second table group"@en .
+
+<internalURI:table1>
+        a                              csvw:Table ;
+        dct:title                      "My test table"@en ,
+                                       "Mijn testtabel"@nl ;
+        dcat:keyword                   "test variables"@en ,
+                                       "testvariabelen"@nl ;
+        csvw:url                       <https://data.health.europa.eu/link/to/csv/with/variables> ;
+        csvw:column                    <internalURI:column1> ,
+                                       <internalURI:column2> .
+
+<internalURI:table2>
+        a                              csvw:Table ;
+        dct:title                      "My second test table"@en ;
+        csvw:column                    <internalURI:column3> .
+
+<internalURI:table3>
+        a                              csvw:Table ;
+        dct:title                      "My third test table"@en ;
+        csvw:column                    <internalURI:column4> .
+
+<internalURI:column1>
+        a                              csvw:Column ;
+        dct:description                "First column"@en ,
+                                       "Eerste kolom"@nl ;
+        csvw:datatype                  "boolean" ;
+        csvw:name                      "Col_1" ;
+        csvw:title                     "Column 1"@en ,
+                                       "Kolom 1"@nl ;
+        csvw:propertyUrl               <https://data.health.europa.eu/link/to/csv/with/variables/Col_1> .
+
+<internalURI:column2>
+        a                              csvw:Column ;
+        dct:description                "Second column"@en ,
+                                       "Tweede kolom"@nl ;
+        csvw:datatype                  "string" ;
+        csvw:name                      "Col_2" ;
+        csvw:title                     "Column 2"@en ,
+                                       "Kolom 2"@nl ;
+        csvw:propertyUrl               <https://data.health.europa.eu/link/to/csv/with/variables/Col_2> .
+
+<internalURI:column3>
+        a                              csvw:Column ;
+        dct:description                "Third column"@en ;
+        csvw:datatype                  "integer" ;
+        csvw:name                      "Col_3" ;
+        csvw:title                     "Column 3"@en .
+
+<internalURI:column4>
+        a                              csvw:Column ;
+        dct:description                "Fourth column"@en ;
+        csvw:datatype                  "date" ;
+        csvw:name                      "Col_4" ;
+        csvw:title                     "Column 4"@en .

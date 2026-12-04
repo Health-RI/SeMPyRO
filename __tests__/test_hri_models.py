@@ -17,16 +17,23 @@ from pathlib import Path
 
 import pytest
 from pydantic_core import PydanticUndefined
+from rdflib import BNode, Graph, URIRef
+from rdflib.compare import isomorphic
 
+from sempyro import LiteralField
 from sempyro.dcat import AccessRights
 from sempyro.foaf import Project
 from sempyro.hri_dcat import (
+    HRIColumn,
     HRICatalog,
     HRIDataService,
     HRIDataset,
     HRIDistribution,
     HRIDatasetSeries,
-    HRIAgent
+    HRIAgent,
+    HRIProvenanceStatement,
+    HRITable,
+    HRITableGroup,
 )
 from sempyro.hri_dcat.vocabularies import DatasetTheme
 
@@ -39,7 +46,11 @@ MODELS_JSON_DIRECTORY = Path(Path(__file__).parents[1].resolve(), "models")
                                         "HRICatalog",
                                         "HRIDistribution",
                                         "HRIDatasetSeries",
-                                        "HRIAgent"
+                                        "HRIAgent",
+                                        "HRIColumn",
+                                        "HRIProvenanceStatement",
+                                        "HRITable",
+                                        "HRITableGroup",
                                         ])
 def test_hri_models(model_name):
     with open(Path(MODELS_JSON_DIRECTORY, "hri_dcat", f"{model_name}.json")) as model_file:

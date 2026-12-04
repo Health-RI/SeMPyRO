@@ -1233,7 +1233,8 @@
   "$namespace": "http://www.w3.org/ns/dcat#",
   "$ontology": [
     "https://www.w3.org/TR/vocab-dcat-3/",
-    "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification"
+    "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+    "https://w3id.org/health-ri/metadata/docs"
   ],
   "$prefix": "dcat",
   "additionalProperties": false,
@@ -1270,23 +1271,31 @@
       "title": "Conforms To"
     },
     "contact_point": {
-      "description": "Relevant contact information for the cataloged resource.",
-      "items": {
-        "anyOf": [
-          {
-            "format": "uri",
-            "minLength": 1,
-            "type": "string"
+      "anyOf": [
+        {
+          "items": {
+            "anyOf": [
+              {
+                "format": "uri",
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "$ref": "#/$defs/VCard"
+              }
+            ]
           },
-          {
-            "$ref": "#/$defs/VCard"
-          }
-        ]
-      },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Relevant contact information for the catalogued resource.",
       "rdf_term": "http://www.w3.org/ns/dcat#contactPoint",
       "rdf_type": "uri",
-      "title": "Contact Point",
-      "type": "array"
+      "title": "Contact Point"
     },
     "creator": {
       "anyOf": [
@@ -1564,7 +1573,7 @@
         }
       ],
       "default": null,
-      "description": "The entity responsible for making the resource available.",
+      "description": "An entity responsible for making the resource available.",
       "rdf_term": "http://purl.org/dc/terms/publisher",
       "rdf_type": "uri",
       "title": "Publisher"
@@ -1958,7 +1967,6 @@
     }
   },
   "required": [
-    "contact_point",
     "description",
     "title"
   ],
