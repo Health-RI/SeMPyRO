@@ -848,6 +848,7 @@ $namespace: http://www.w3.org/ns/dcat#
 $ontology:
 - https://www.w3.org/TR/vocab-dcat-3/
 - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+- https://w3id.org/health-ri/metadata/docs
 $prefix: dcat
 additionalProperties: false
 properties:
@@ -873,17 +874,20 @@ properties:
     rdf_type: uri
     title: Conforms To
   contact_point:
-    description: Relevant contact information for the cataloged resource.
-    items:
-      anyOf:
-      - format: uri
-        minLength: 1
-        type: string
-      - $ref: '#/$defs/VCard'
+    anyOf:
+    - items:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - $ref: '#/$defs/VCard'
+      type: array
+    - type: 'null'
+    default:
+    description: Relevant contact information for the catalogued resource.
     rdf_term: http://www.w3.org/ns/dcat#contactPoint
     rdf_type: uri
     title: Contact Point
-    type: array
   creator:
     anyOf:
     - items:
@@ -1065,7 +1069,7 @@ properties:
     - $ref: '#/$defs/Agent'
     - type: 'null'
     default:
-    description: The entity responsible for making the resource available.
+    description: An entity responsible for making the resource available.
     rdf_term: http://purl.org/dc/terms/publisher
     rdf_type: uri
     title: Publisher
@@ -1317,7 +1321,6 @@ properties:
     rdf_type: uri
     title: Frequency
 required:
-- contact_point
 - description
 - title
 title: http://www.w3.org/ns/dcat#DatasetSeries

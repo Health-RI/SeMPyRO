@@ -79,9 +79,16 @@ This package includes the following classes for the **Health-RI core model**:
 - HRICatalog
 - HRIDistribution
 - HRIDataService
+- HRIColumn
+- HRITable
+- HRITableGroup
+- HRIProvenanceStatement
 ```python
 # to import
-from sempyro.hri_dcat import HRIDataset, HRICatalog, HRIDistribution, HRIDataService
+from sempyro.hri_dcat import (
+    HRIDataset, HRICatalog, HRIDistribution, HRIDataService,
+    HRIColumn, HRITable, HRITableGroup, HRIProvenanceStatement,
+)
 ```
 
 Note: The Health-RI core model imposes more restrictions on the cardinality, e.g., regarding mandatory and recommended
@@ -98,9 +105,12 @@ from the package:
 - GEOSPARQL - GeoSPARQL Ontology Namespace, generated based on [Open Geospatial Consortium documentation](https://opengeospatial.github.io/ogc-geosparql/geosparql11/geo.ttl#)
 - LOCN - ISA Location Core Vocabulary Namespace, generated based on [ISA Programme Location Core Vocabulary specification](https://semiceu.github.io/Core-Location-Vocabulary/releases/w3c/locn.ttl)
 - Greg - [OWL-Time Gregorian Calendar](https://www.w3.org/ns/time/gregorian#) namespace
+- EDAM - [EDAM ontology](http://edamontology.org/) namespace
+- HRI - Health-RI namespace
+- SCHEMA - [Schema.org](https://schema.org/) namespace
 ```python
 # to import
-from sempyro.namespaces import DCATv3, ADMS, FREQ, GeoSPARQL, LOCN, Greg
+from sempyro.namespaces import DCATv3, ADMS, FREQ, GeoSPARQL, LOCN, Greg, EDAM, HRI, SCHEMA
 ```
 
 ### Enum classes

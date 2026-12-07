@@ -40,6 +40,7 @@ class HRIDistribution(DCATDistribution):
             "$ontology": [
                 "https://www.w3.org/TR/vocab-dcat-3/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs",
             ],
             "$namespace": str(DCAT),
             "$IRI": DCAT.Distribution,
@@ -79,7 +80,8 @@ class HRIDistribution(DCATDistribution):
             "rdf_type": "uri",
         },
     )
-    format: AnyHttpUrl = Field(
+    format: Optional[AnyHttpUrl] = Field(
+        default=None,
         description="The file format, physical medium, or dimensions of the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.format,
@@ -110,14 +112,16 @@ class HRIDistribution(DCATDistribution):
             "rdf_type": "uri",
         },
     )
-    rights: AnyHttpUrl = Field(
+    rights: Optional[AnyHttpUrl] = Field(
+        default=None,
         description="Information about rights held in and over the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.rights,
             "rdf_type": "uri",
         },
     )
-    byte_size: Union[int, LiteralField] = Field(
+    byte_size: Optional[Union[int, LiteralField]] = Field(
+        default=None,
         description="The size of a distribution in bytes.",
         json_schema_extra={
             "rdf_term": DCAT.byteSize,
@@ -135,7 +139,7 @@ class HRIDistribution(DCATDistribution):
     )
     documentation: Optional[List[AnyHttpUrl]] = Field(
         default=None,
-        description="Additional documentation about the distribution.",
+        description="A homepage for some thing.",
         json_schema_extra={
             "rdf_term": FOAF.page,
             "rdf_type": "uri",
@@ -168,7 +172,7 @@ class HRIDistribution(DCATDistribution):
 
     modification_date: Optional[Union[str, date, AwareDatetime, NaiveDatetime]] = Field(
         default=None,
-        description="Most recent date on which the resource was changed, updated or modified.",
+        description="Date on which the resource was changed.",
         json_schema_extra={
             "rdf_term": DCTERMS.modified,
             "rdf_type": "datetime_literal",
@@ -177,7 +181,7 @@ class HRIDistribution(DCATDistribution):
 
     release_date: Optional[Union[str, datetime, date, AwareDatetime, NaiveDatetime]] = Field(
         default=None,
-        description="Date of formal issuance (e.g., publication) of the resource.",
+        description="Date of formal issuance of the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.issued,
             "rdf_type": "datetime_literal",
@@ -185,7 +189,7 @@ class HRIDistribution(DCATDistribution):
     )
     retention_period: Optional[Union[AnyHttpUrl, PeriodOfTime]] = Field(
         default=None,
-        description="A temporal period which the dataset is available for secondary use.",
+        description="A temporal period during which the dataset is available for secondary use.",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.retentionPeriod,
             "rdf_type": "uri",
@@ -193,7 +197,7 @@ class HRIDistribution(DCATDistribution):
     )
     status: Optional[Union[AnyHttpUrl, DistributionStatus]] = Field(
         default=None,
-        description="The status of the distribution (e.g., under development, completed, deprecated, withdrawn).",
+        description="The status of the Asset in the context of a particular workflow process.",
         json_schema_extra={
             "rdf_term": ADMS.status,
             "rdf_type": "uri",

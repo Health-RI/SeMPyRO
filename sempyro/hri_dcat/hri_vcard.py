@@ -36,6 +36,7 @@ class HRIVCard(VCard):
             "$ontology": [
                 "https://www.w3.org/TR/vcard-rdf/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs",
             ],
             "$namespace": str(VCARD),
             "$IRI": VCARD.Kind,
@@ -50,7 +51,8 @@ class HRIVCard(VCard):
             "rdf_type": "uri",
         },
     )
-    formatted_name: Union[str, LiteralField] = Field(
+    formatted_name: Optional[Union[str, LiteralField]] = Field(
+        default=None,
         description="The formatted text corresponding to the name of the object.",
         json_schema_extra={
             "rdf_term": VCARD.fn,
@@ -59,7 +61,7 @@ class HRIVCard(VCard):
     )
     contact_page: Optional[List[AnyHttpUrl]] = Field(
         default=None,
-        description="A webpage that either allows to make contact (e.g. a webform) or provides information on how to get in touch.",
+        description="To specify a uniform resource locator associated with the object.",
         json_schema_extra={
             "rdf_term": VCARD.hasURL,
             "rdf_type": "uri",

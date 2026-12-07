@@ -24,6 +24,9 @@ from .HEALTHDCATAP import HEALTHDCATAP
 from .DPV import DPV
 from .DQV import DQV
 from .OA import OA
+from .EDAM import EDAM
+from .HRI import HRI
+from .SCHEMA import SCHEMA
 
 __all__ = (
     "ADMS",
@@ -38,5 +41,8 @@ __all__ = (
     "HEALTHDCATAP",
     "DPV",
     "DQV",
-    "OA"
+    "OA",
+    "EDAM",
+    "HRI",
+    "SCHEMA",
 )

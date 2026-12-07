@@ -14,10 +14,14 @@
 
 from .hri_agent import HRIAgent
 from .hri_catalog import HRICatalog
+from .hri_column import HRIColumn
 from .hri_dataset import HRIDataset
 from .hri_data_service import HRIDataService
 from .hri_dataset_series import HRIDatasetSeries
 from .hri_distribution import HRIDistribution
+from .hri_provenancestatement import HRIProvenanceStatement
+from .hri_table import HRITable
+from .hri_tablegroup import HRITableGroup
 from .hri_vcard import HRIVCard
 from .vocabularies import GeonovumLicences, DatasetTheme, DatasetStatus, DistributionStatus
 
@@ -29,6 +33,10 @@ __all__ = (
     "HRIAgent",
     "HRIVCard",
     "HRIDatasetSeries",
+    "HRIColumn",
+    "HRIProvenanceStatement",
+    "HRITable",
+    "HRITableGroup",
     # Enum classes
     "DatasetTheme",
     "GeonovumLicences",

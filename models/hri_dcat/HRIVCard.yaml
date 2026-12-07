@@ -40,6 +40,7 @@ $namespace: http://www.w3.org/2006/vcard/ns#
 $ontology:
 - https://www.w3.org/TR/vcard-rdf/
 - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+- https://w3id.org/health-ri/metadata/docs
 $prefix: v
 additionalProperties: false
 description: "The vCard class is equivalent to the new Kind class, which is the parent
@@ -58,6 +59,8 @@ properties:
     anyOf:
     - type: string
     - $ref: '#/$defs/LiteralField'
+    - type: 'null'
+    default:
     description: The formatted text corresponding to the name of the object.
     rdf_term: http://www.w3.org/2006/vcard/ns#fn
     rdf_type: rdfs_literal
@@ -82,13 +85,12 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A webpage that either allows to make contact (e.g. a webform) 
-      or provides information on how to get in touch.
+    description: To specify a uniform resource locator associated with the 
+      object.
     rdf_term: http://www.w3.org/2006/vcard/ns#hasURL
     rdf_type: uri
     title: Contact Page
 required:
 - hasEmail
-- formatted_name
 title: HRIVCard
 type: object

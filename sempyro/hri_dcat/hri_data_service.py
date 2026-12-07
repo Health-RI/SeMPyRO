@@ -32,14 +32,17 @@ class HRIDataService(DCATDataService):
 
     model_config = ConfigDict(
         json_schema_extra={
-            "$ontology": "https://www.w3.org/TR/vocab-dcat-3/",
+            "$ontology": [
+                "https://www.w3.org/TR/vocab-dcat-3/",
+                "https://w3id.org/health-ri/metadata/docs",
+            ],
             "$namespace": str(DCAT),
             "$IRI": DCAT.DataService,
             "$prefix": "dcat",
         }
     )
     access_rights: AccessRights = Field(
-        description="Information about who access the resource or an indication of its security status.",
+        description="Information about who can access the resource or an indication of its security status.",
         json_schema_extra={
             "rdf_term": DCTERMS.accessRights,
             "rdf_type": "uri",
@@ -62,7 +65,7 @@ class HRIDataService(DCATDataService):
         },
     )
     contact_point: Union[AnyHttpUrl, HRIVCard] = Field(
-        description="Relevant contact information for the cataloged resource.",
+        description="Relevant contact information for the catalogued resource.",
         json_schema_extra={
             "rdf_term": DCAT.contactPoint,
             "rdf_type": "uri",
@@ -124,8 +127,8 @@ class HRIDataService(DCATDataService):
         },
     )
     endpoint_description: AnyHttpUrl = Field(
-        description="A description of the services available via the end-points, including their operations, "
-                    "parameters etc.",
+        description="A description of the services available via the endpoints, including their operations, "
+                    "parameters, etc.",
         json_schema_extra={
             "rdf_term": DCAT.endpointDescription,
             "rdf_type": "uri",
@@ -146,7 +149,7 @@ class HRIDataService(DCATDataService):
         },
     )
     publisher: Union[AnyHttpUrl, HRIAgent] = Field(
-        description="The entity responsible for making the resource available.",
+        description="An entity responsible for making the resource available.",
         json_schema_extra={
             "rdf_term": DCTERMS.publisher,
             "rdf_type": "uri",

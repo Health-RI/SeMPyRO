@@ -32,6 +32,7 @@ class HRIAgent(Agent):
             "$ontology": [
                 "https://xmlns.com/foaf/spec/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs"
             ],
             "$namespace": str(FOAF),
             "$IRI": FOAF.Agent,
@@ -54,10 +55,9 @@ class HRIAgent(Agent):
         },
     )
     mbox: AnyUrl = Field(
-        description="A email address via which contact can be made. "
-        "This property SHOULD be used to provide the email address of the Agent, "
-        "specified using fully qualified mailto: URI scheme [RFC6068]."
-        "The email SHOULD be used to establish a communication channel to the agent.",
+        description="An email address via which contact can be made. This property SHOULD be used to provide the email "
+                    "address of the Agent, specified using the fully qualified mailto: URI scheme defined in RFC 6068. "
+                    "The email SHOULD be used to establish a communication channel to the agent.",
         json_schema_extra={
             "rdf_term": FOAF.mbox,
             "rdf_type": "uri",

@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.9"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -3784,7 +3784,7 @@ wheels = [
 
 [[package]]
 name = "sempyro"
-version = "2.2.1"
+version = "2.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "email-validator" },
@@ -3818,7 +3818,7 @@ requires-dist = [
     { name = "fairclient", marker = "extra == 'notebook-docs'", specifier = ">=1.0.0" },
     { name = "notebook", marker = "extra == 'notebook-docs'", specifier = ">=7.0.6" },
     { name = "pandas", marker = "extra == 'notebook-docs'", specifier = ">=1.5.3" },
-    { name = "pydantic", specifier = "~=2.13.0" },
+    { name = "pydantic", specifier = ">=2.13,<2.15" },
     { name = "python-dateutil", specifier = "~=2.8" },
     { name = "rdflib", specifier = ">=7.0.0" },
     { name = "ruamel-yaml", specifier = ">=0.18.5,<0.20.0" },
