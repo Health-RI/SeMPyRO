@@ -55,6 +55,8 @@ class HEALTHDCATAP(DefinedNamespace):
     populationCoverage: URIRef
     publisherType: URIRef
     publisherNote: URIRef
+    publishernote: URIRef
+    publishertype: URIRef
     retentionPeriod: URIRef
 
     _NS = Namespace("http://healthdataportal.eu/ns/health#")
