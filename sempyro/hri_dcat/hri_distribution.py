@@ -189,6 +189,7 @@ class HRIDistribution(DCATDistribution):
     )
     retention_period: Optional[Union[AnyHttpUrl, PeriodOfTime]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the upcoming major release. Use 'availability' instead.",
         description="A temporal period during which the dataset is available for secondary use.",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.retentionPeriod,
@@ -200,6 +201,14 @@ class HRIDistribution(DCATDistribution):
         description="The status of the Asset in the context of a particular workflow process.",
         json_schema_extra={
             "rdf_term": ADMS.status,
+            "rdf_type": "uri",
+        },
+    )
+    availability: Optional[AnyHttpUrl] = Field(
+        default=None,
+        description="An indication of how long it is planned to keep the Distribution of the Dataset available.",
+        json_schema_extra={
+            "rdf_term": DCATAPv3.availability,
             "rdf_type": "uri",
         },
     )

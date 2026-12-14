@@ -73,6 +73,7 @@ class HRIDataService(DCATDataService):
     )
     creator: Optional[List[Union[AnyHttpUrl, HRIAgent]]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="An entity responsible for making the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.creator,
