@@ -72,6 +72,7 @@ class HRIAgent(Agent):
     )
     spatial: Optional[List[Union[AnyHttpUrl, Location]]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="Spatial characteristics of the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.spatial,
@@ -80,17 +81,19 @@ class HRIAgent(Agent):
     )
     publisher_note: Optional[Union[str, LiteralField]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="A description of the publisher activities.",
         json_schema_extra={
-            "rdf_term": HEALTHDCATAP.publisherNote,
+            "rdf_term": HEALTHDCATAP.publishernote,
             "rdf_type": "rdfs_literal",
         },
     )
     publisher_type: Optional[Union[AnyUrl, URIRef]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="A type of organisation that makes the Dataset available.",
         json_schema_extra={
-            "rdf_term": HEALTHDCATAP.publisherType,
+            "rdf_term": HEALTHDCATAP.publishertype,
             "rdf_type": "uri",
         },
     )
