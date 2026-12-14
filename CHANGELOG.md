@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 - feat(hri_dcat): sync property descriptions with Health-RI v2.1.0
 - test(hri_dcat): check new classes against Health-RI v2.1.0 known good data
+- feat(hri_dcat): cardinality relaxed from required to optional (0..n) for `HRIDistribution` `format`, `rights` and `byte_size`, `HRIDatasetSeries.contact_point` and `HRIVCard.formatted_name` (Health-RI v2.1.0); code or schemas relying on these being required will behave differently
 - fix(dcat): `has_version` now emits `dcat:hasVersion` instead of `dct:hasVersion`
 - fix(hri_dcat): `HRIAgent.publisher_note` and `publisher_type` now emit the lowercase `healthdcatap:publishernote` and `healthdcatap:publishertype` predicates
 
