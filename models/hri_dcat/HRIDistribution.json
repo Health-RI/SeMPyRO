@@ -1080,7 +1080,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -1874,7 +1874,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -2750,7 +2750,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -3828,7 +3828,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -4705,6 +4705,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "Spatial characteristics of the resource.",
           "rdf_term": "http://purl.org/dc/terms/spatial",
           "rdf_type": "uri",
@@ -4723,8 +4724,9 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "A description of the publisher activities.",
-          "rdf_term": "http://healthdataportal.eu/ns/health#publisherNote",
+          "rdf_term": "http://healthdataportal.eu/ns/health#publishernote",
           "rdf_type": "rdfs_literal",
           "title": "Publisher Note"
         },
@@ -4740,8 +4742,9 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "A type of organisation that makes the Dataset available.",
-          "rdf_term": "http://healthdataportal.eu/ns/health#publisherType",
+          "rdf_term": "http://healthdataportal.eu/ns/health#publishertype",
           "rdf_type": "uri",
           "title": "Publisher Type"
         },
@@ -4944,6 +4947,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "An entity responsible for making the resource.",
           "rdf_term": "http://purl.org/dc/terms/creator",
           "rdf_type": "uri",
@@ -5330,7 +5334,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -5724,6 +5728,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "An established standard to which the described resource conforms.",
           "rdf_term": "http://purl.org/dc/terms/conformsTo",
           "rdf_type": "uri",
@@ -6152,7 +6157,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -6552,6 +6557,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "Health classifications and their codes associated with the dataset",
           "rdf_term": "http://healthdataportal.eu/ns/health#hasCodeValues",
           "rdf_type": "uri",
@@ -6572,6 +6578,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "Coding systems in use (e.g. ICD-10-CM, DGRs, SNOMED CT, ...)",
           "rdf_term": "http://healthdataportal.eu/ns/health#hasCodingSystem",
           "rdf_type": "uri",
@@ -6612,6 +6619,7 @@
             }
           ],
           "default": null,
+          "deprecated": true,
           "description": "A category of the Dataset or tag describing the Dataset.",
           "rdf_term": "http://healthdataportal.eu/ns/health#healthTheme",
           "rdf_type": "uri",
@@ -8769,6 +8777,7 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "A temporal period during which the dataset is available for secondary use.",
       "rdf_term": "http://healthdataportal.eu/ns/health#retentionPeriod",
       "rdf_type": "uri",
@@ -8793,6 +8802,23 @@
       "rdf_term": "http://www.w3.org/ns/adms#status",
       "rdf_type": "uri",
       "title": "Status"
+    },
+    "availability": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "An indication of how long it is planned to keep the Distribution of the Dataset available.",
+      "rdf_term": "http://data.europa.eu/r5r/availability",
+      "rdf_type": "uri",
+      "title": "Availability"
     }
   },
   "required": [

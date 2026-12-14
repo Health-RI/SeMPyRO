@@ -366,6 +366,7 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "Spatial characteristics of the resource.",
       "rdf_term": "http://purl.org/dc/terms/spatial",
       "rdf_type": "uri",
@@ -384,8 +385,9 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "A description of the publisher activities.",
-      "rdf_term": "http://healthdataportal.eu/ns/health#publisherNote",
+      "rdf_term": "http://healthdataportal.eu/ns/health#publishernote",
       "rdf_type": "rdfs_literal",
       "title": "Publisher Note"
     },
@@ -401,8 +403,9 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "A type of organisation that makes the Dataset available.",
-      "rdf_term": "http://healthdataportal.eu/ns/health#publisherType",
+      "rdf_term": "http://healthdataportal.eu/ns/health#publishertype",
       "rdf_type": "uri",
       "title": "Publisher Type"
     },
