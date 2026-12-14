@@ -10,10 +10,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Added
 - feat(hri_dcat): add `HRIColumn`, `HRITable`, `HRITableGroup` and `HRIProvenanceStatement` classes (Health-RI v2.1.0)
 - feat(namespaces): add `EDAM`, `HRI` and `SCHEMA` namespaces and `HEALTHDCATAP.hasVariables`
+- feat(hri_dcat): add `HRIActivity` and `HRIDistribution.availability`
 
 ### Changed
 - feat(hri_dcat): sync property descriptions with Health-RI v2.1.0
 - test(hri_dcat): check new classes against Health-RI v2.1.0 known good data
+- fix(dcat): `has_version` now emits `dcat:hasVersion` instead of `dct:hasVersion`
+- fix(hri_dcat): `HRIAgent.publisher_note` and `publisher_type` now emit the lowercase `healthdcatap:publishernote` and `healthdcatap:publishertype` predicates
+
+### Deprecated
+Per Health-RI v2.1.0, to be removed or changed in the next major release:
+- `HRIAgent`: `spatial`, `publisher_note`, `publisher_type`
+- `HRIDataService`: `creator`
+- `HRIDistribution`: `retention_period` (use `availability`)
+- `HRIDataset`: `code_values` (Wikidata URIs will be replaced with free text); `coding_system`, `conforms_to`, `health_theme` (Wikidata URIs will be replaced with controlled vocabulary terms)
 
 
 ##  [v2.2.0] - 2026-03-06
