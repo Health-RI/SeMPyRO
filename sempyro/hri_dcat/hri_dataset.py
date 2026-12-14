@@ -82,6 +82,7 @@ class HRIDataset(DCATDataset):
 
     code_values: Optional[List[AnyHttpUrl]] = Field(
         default=None,
+        deprecated="The use of Wikidata URIs will be replaced with free text in the next major release.",
         description="Health classifications and their codes associated with the dataset",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.hasCodeValues,
@@ -91,6 +92,7 @@ class HRIDataset(DCATDataset):
 
     coding_system: Optional[List[AnyHttpUrl]] = Field(
         default=None,
+        deprecated="The use of Wikidata URIs will be replaced with terms from a controlled vocabulary in the next major release.",
         description="Coding systems in use (e.g. ICD-10-CM, DGRs, SNOMED CT, ...)",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.hasCodingSystem,
@@ -100,6 +102,7 @@ class HRIDataset(DCATDataset):
 
     conforms_to: Optional[List[AnyHttpUrl]] = Field(
         default=None,
+        deprecated="The use of Wikidata URIs will be replaced with terms from a controlled vocabulary in the next major release.",
         description="An established standard to which the described resource conforms.",
         json_schema_extra={
             "rdf_term": DCTERMS.conformsTo,
@@ -144,6 +147,7 @@ class HRIDataset(DCATDataset):
 
     health_theme: Optional[List[AnyHttpUrl]] = Field(
         default=None,
+        deprecated="The use of Wikidata URIs will be replaced with terms from a controlled vocabulary in the next major release.",
         description="A category of the Dataset or tag describing the Dataset.",
         json_schema_extra={
             "rdf_term": HEALTHDCATAP.healthTheme,
