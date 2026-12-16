@@ -1,0 +1,3 @@
+# Keep the lock file out of Sourcery reviews (PR size limit).
+ignore:
+  - uv.lock

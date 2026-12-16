@@ -32,6 +32,7 @@ class HRIAgent(Agent):
             "$ontology": [
                 "https://xmlns.com/foaf/spec/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs"
             ],
             "$namespace": str(FOAF),
             "$IRI": FOAF.Agent,
@@ -54,10 +55,9 @@ class HRIAgent(Agent):
         },
     )
     mbox: AnyUrl = Field(
-        description="A email address via which contact can be made. "
-        "This property SHOULD be used to provide the email address of the Agent, "
-        "specified using fully qualified mailto: URI scheme [RFC6068]."
-        "The email SHOULD be used to establish a communication channel to the agent.",
+        description="An email address via which contact can be made. This property SHOULD be used to provide the email "
+                    "address of the Agent, specified using the fully qualified mailto: URI scheme defined in RFC 6068. "
+                    "The email SHOULD be used to establish a communication channel to the agent.",
         json_schema_extra={
             "rdf_term": FOAF.mbox,
             "rdf_type": "uri",
@@ -72,6 +72,7 @@ class HRIAgent(Agent):
     )
     spatial: Optional[List[Union[AnyHttpUrl, Location]]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="Spatial characteristics of the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.spatial,
@@ -80,17 +81,19 @@ class HRIAgent(Agent):
     )
     publisher_note: Optional[Union[str, LiteralField]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="A description of the publisher activities.",
         json_schema_extra={
-            "rdf_term": HEALTHDCATAP.publisherNote,
+            "rdf_term": HEALTHDCATAP.publishernote,
             "rdf_type": "rdfs_literal",
         },
     )
     publisher_type: Optional[Union[AnyUrl, URIRef]] = Field(
         default=None,
+        deprecated="This property will be deprecated in the next major release.",
         description="A type of organisation that makes the Dataset available.",
         json_schema_extra={
-            "rdf_term": HEALTHDCATAP.publisherType,
+            "rdf_term": HEALTHDCATAP.publishertype,
             "rdf_type": "uri",
         },
     )

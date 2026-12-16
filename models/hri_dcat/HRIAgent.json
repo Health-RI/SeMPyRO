@@ -286,7 +286,8 @@
   "$namespace": "http://xmlns.com/foaf/0.1/",
   "$ontology": [
     "https://xmlns.com/foaf/spec/",
-    "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification"
+    "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+    "https://w3id.org/health-ri/metadata/docs"
   ],
   "$prefix": "foaf",
   "additionalProperties": false,
@@ -326,7 +327,7 @@
       "type": "array"
     },
     "mbox": {
-      "description": "A email address via which contact can be made. This property SHOULD be used to provide the email address of the Agent, specified using fully qualified mailto: URI scheme [RFC6068].The email SHOULD be used to establish a communication channel to the agent.",
+      "description": "An email address via which contact can be made. This property SHOULD be used to provide the email address of the Agent, specified using the fully qualified mailto: URI scheme defined in RFC 6068. The email SHOULD be used to establish a communication channel to the agent.",
       "format": "uri",
       "minLength": 1,
       "rdf_term": "http://xmlns.com/foaf/0.1/mbox",
@@ -365,6 +366,7 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "Spatial characteristics of the resource.",
       "rdf_term": "http://purl.org/dc/terms/spatial",
       "rdf_type": "uri",
@@ -383,8 +385,9 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "A description of the publisher activities.",
-      "rdf_term": "http://healthdataportal.eu/ns/health#publisherNote",
+      "rdf_term": "http://healthdataportal.eu/ns/health#publishernote",
       "rdf_type": "rdfs_literal",
       "title": "Publisher Note"
     },
@@ -400,8 +403,9 @@
         }
       ],
       "default": null,
+      "deprecated": true,
       "description": "A type of organisation that makes the Dataset available.",
-      "rdf_term": "http://healthdataportal.eu/ns/health#publisherType",
+      "rdf_term": "http://healthdataportal.eu/ns/health#publishertype",
       "rdf_type": "uri",
       "title": "Publisher Type"
     },
