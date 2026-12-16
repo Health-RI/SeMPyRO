@@ -53,8 +53,6 @@ class HEALTHDCATAP(DefinedNamespace):
     numberOfRecords: URIRef
     numberOfUniqueIndividuals: URIRef
     populationCoverage: URIRef
-    publisherType: URIRef
-    publisherNote: URIRef
     publishernote: URIRef
     publishertype: URIRef
     retentionPeriod: URIRef
