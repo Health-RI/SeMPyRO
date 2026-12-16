@@ -21,4 +21,5 @@ class EDAM(DefinedNamespace):
     """
     has_topic: URIRef  # Relates a resource to a topic that it is about.
 
-    _NS = Namespace("http://edamontology.org/")
+    # Vocabulary IRI (RDF identifier), not a network call; https:// would be a different IRI.
+    _NS = Namespace("http://edamontology.org/")  # NOSONAR
