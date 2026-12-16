@@ -13,10 +13,10 @@
 # limitations under the License.
 
 from datetime import date, datetime
-from typing import Union
+from typing import Optional, Union
 
 import pytest
-from pydantic import AwareDatetime, NaiveDatetime, field_validator
+from pydantic import AwareDatetime, Field, NaiveDatetime, field_validator
 from rdflib import XSD, Graph, Literal, URIRef
 from rdflib.compare import to_isomorphic
 
@@ -72,3 +72,25 @@ def test_time_serialization(issued, expected_date):
     actual = dataset.to_graph(URIRef("http://example.com/1"))
     expected = Graph().parse(data=expected, format="ttl")
     assert to_isomorphic(actual) == to_isomorphic(expected)
+
+
+class _DeprecatedFieldModel(RDFModel):
+    old: Optional[str] = Field(default=None, deprecated="Use 'new' instead.")
+    new: Optional[str] = None
+
+
+def test_assigning_deprecated_field_warns():
+    model = _DeprecatedFieldModel()
+    with pytest.warns(DeprecationWarning, match="'old': Use 'new' instead."):
+        model.old = "value"
+
+
+def test_initialising_deprecated_field_warns():
+    with pytest.warns(DeprecationWarning, match="'old'"):
+        _DeprecatedFieldModel(old="value")
+
+
+def test_assigning_regular_field_does_not_warn(recwarn):
+    model = _DeprecatedFieldModel()
+    model.new = "value"
+    assert not [w for w in recwarn if issubclass(w.category, DeprecationWarning)]
