@@ -16,6 +16,7 @@ import json
 import logging
 import re
 import sys
+import warnings
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Dict, List, Type, Union, Optional
@@ -29,6 +30,7 @@ from pydantic import (
     ConfigDict,
     Field,
     NaiveDatetime,
+    ValidationInfo,
     field_validator,
     model_validator,
 )
@@ -156,6 +158,15 @@ class RDFModel(BaseModel):
                               arbitrary_types_allowed=True,
                               validate_assignment=True
                               )
+
+    @field_validator("*", mode="after")
+    @classmethod
+    def warn_if_deprecated(cls, value: Any, info: ValidationInfo) -> Any:
+        """Pydantic only warns when deprecated fields are accessed; also warn when they are set."""
+        field_info = cls.model_fields.get(info.field_name)
+        if field_info is not None and field_info.deprecated:
+            warnings.warn(f"'{info.field_name}': {field_info.deprecation_message}", DeprecationWarning, stacklevel=2)
+        return value
 
     def to_graph_node(self,
                       graph: Graph,
