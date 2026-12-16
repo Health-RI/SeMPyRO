@@ -81,16 +81,16 @@ class _DeprecatedFieldModel(RDFModel):
 
 def test_assigning_deprecated_field_warns():
     model = _DeprecatedFieldModel()
-    with pytest.warns(DeprecationWarning, match="'old': Use 'new' instead."):
+    with pytest.warns(FutureWarning, match="'old': Use 'new' instead."):
         model.old = "value"
 
 
 def test_initialising_deprecated_field_warns():
-    with pytest.warns(DeprecationWarning, match="'old'"):
+    with pytest.warns(FutureWarning, match="'old'"):
         _DeprecatedFieldModel(old="value")
 
 
 def test_assigning_regular_field_does_not_warn(recwarn):
     model = _DeprecatedFieldModel()
     model.new = "value"
-    assert not [w for w in recwarn if issubclass(w.category, DeprecationWarning)]
+    assert not [w for w in recwarn if issubclass(w.category, FutureWarning)]

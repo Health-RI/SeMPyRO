@@ -165,7 +165,7 @@ class RDFModel(BaseModel):
         """Pydantic only warns when deprecated fields are accessed; also warn when they are set."""
         field_info = cls.model_fields.get(info.field_name)
         if field_info is not None and field_info.deprecated:
-            warnings.warn(f"'{info.field_name}': {field_info.deprecation_message}", DeprecationWarning, stacklevel=2)
+            warnings.warn(f"'{info.field_name}': {field_info.deprecation_message}", FutureWarning, stacklevel=2)
         return value
 
     def to_graph_node(self,
