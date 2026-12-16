@@ -1,0 +1,165 @@
+$IRI: http://www.w3.org/ns/csvw#Table
+$defs:
+  HRIColumn:
+    $IRI: http://www.w3.org/ns/csvw#Column
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      name:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: A technical name given to the Variable as it appears in the
+          CSV file.
+        rdf_term: http://www.w3.org/ns/csvw#name
+        rdf_type: rdfs_literal
+        title: Name
+      title:
+        description: A human-readable name given to the Variable.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://www.w3.org/ns/csvw#title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+      description:
+        description: Variable description.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/description
+        rdf_type: rdfs_literal
+        title: Description
+        type: array
+      datatype:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: Specifies the expected datatype of the values in the 
+          column.
+        rdf_term: http://www.w3.org/ns/csvw#datatype
+        rdf_type: rdfs_literal
+        title: Datatype
+      property_url:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: 'null'
+        default:
+        description: A URI template used to define the RDF predicate associated 
+          with the values in the column, relative to each row.
+        rdf_term: http://www.w3.org/ns/csvw#propertyUrl
+        rdf_type: uri
+        title: Property Url
+    required:
+    - name
+    - title
+    - description
+    - datatype
+    title: HRIColumn
+    type: object
+  LiteralField:
+    description: "Model to handle literal fields\nAttributes\n----------\ndatatype
+      : str, pydantic.AnyUrl Optional\n    datatype for literal value e.g. 'xsd:date'
+      see https://www.w3.org/TR/xmlschema-2/#built-in-datatypes\nlanguage : str Optional\n\
+      \    RFC 3066 language tag, see https://datatracker.ietf.org/doc/html/rfc3066.html,
+      and also IANA-administrated \n    namespace of language tags: https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry\n\
+      value : str\n    literal value\neither datatype or language, or none of these
+      two attributes should be provided \nas per http://www.w3.org/TR/rdf-concepts/#section-Graph-Literal"
+    properties:
+      datatype:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: string
+        - type: 'null'
+        default:
+        description: datatype,see 
+          https://www.w3.org/TR/xmlschema-2/#built-in-datatypes
+        title: Datatype
+      language:
+        anyOf:
+        - type: string
+        - type: 'null'
+        default:
+        description: 'RFC 3066 language tag, see https://datatracker.ietf.org/doc/html/rfc3066.html,and
+          also IANA-administrated namespace of language tags: https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry'
+        title: Language
+      value:
+        description: Field value
+        title: Value
+        type: string
+    required:
+    - value
+    title: LiteralField
+    type: object
+$namespace: http://www.w3.org/ns/csvw#
+$ontology:
+- https://www.w3.org/ns/csvw
+- https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+- https://w3id.org/health-ri/metadata/docs
+$prefix: csvw
+additionalProperties: false
+properties:
+  url:
+    anyOf:
+    - format: uri
+      minLength: 1
+      type: string
+    - type: 'null'
+    default:
+    description: The URL of the CSV file to which this table refers.
+    rdf_term: http://www.w3.org/ns/csvw#url
+    rdf_type: uri
+    title: Url
+  title:
+    description: Table title.
+    items:
+      anyOf:
+      - type: string
+      - $ref: '#/$defs/LiteralField'
+    rdf_term: http://purl.org/dc/terms/title
+    rdf_type: rdfs_literal
+    title: Title
+    type: array
+  keyword:
+    anyOf:
+    - items:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+      type: array
+    - type: 'null'
+    default:
+    description: A keyword or tag describing the table.
+    rdf_term: http://www.w3.org/ns/dcat#keyword
+    rdf_type: rdfs_literal
+    title: Keyword
+  column:
+    description: A variable (column) defines metadata about one field in the CSV
+      file.
+    items:
+      anyOf:
+      - format: uri
+        minLength: 1
+        type: string
+      - $ref: '#/$defs/HRIColumn'
+    rdf_term: http://www.w3.org/ns/csvw#column
+    rdf_type: uri
+    title: Column
+    type: array
+required:
+- title
+- column
+title: HRITable
+type: object

@@ -17,11 +17,20 @@ The table below shows the version of the models to which SeMPyRO adheres to.
 
 | Model             | Version | URL                                                                                                     |
 |-------------------|---------|---------------------------------------------------------------------------------------------------------|
-| Health-RI         | v2.0.2  | [health-ri-metadata](https://github.com/Health-RI/health-ri-metadata/tree/v2.0.2)                       |
+| Health-RI         | v2.1.0  | [health-ri-metadata](https://github.com/Health-RI/health-ri-metadata/tree/v2.1.0)                       |
 | DCAT-AP           | 3.0.0   | [DCAT-AP](https://semiceu.github.io/DCAT-AP/releases/3.0.0/)                                            |
 | Health-DCAT-AP    | 6.0.0   | [Health-DCAT-AP](https://healthdataeu.pages.code.europa.eu/healthdcat-ap/releases/release-6/index.html) |
 
 Note: The Health-DCAT-AP implementation currently includes the minimal subset of fields needed to support the GDI use case.
+
+### Deprecations
+
+Health-RI v2.1.0 flags these properties for removal or change in the next major release. Using them emits a deprecation warning.
+
+- `HRIAgent`: `spatial`, `publisher_note`, `publisher_type`
+- `HRIDataService`: `creator`
+- `HRIDistribution`: `retention_period` (use `availability`)
+- `HRIDataset`: `code_values`, `coding_system`, `conforms_to`, `health_theme` (the value format will change from Wikidata URIs to free text or controlled vocabulary terms)
 
 
 ## Background

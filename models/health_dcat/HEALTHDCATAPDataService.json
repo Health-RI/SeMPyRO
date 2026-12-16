@@ -998,7 +998,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -1874,7 +1874,7 @@
           ],
           "default": null,
           "description": "This resource has a more specific, versioned resource",
-          "rdf_term": "http://purl.org/dc/terms/hasVersion",
+          "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
           "rdf_type": "uri",
           "title": "Has Version"
         },
@@ -4021,7 +4021,7 @@
       ],
       "default": null,
       "description": "This resource has a more specific, versioned resource",
-      "rdf_term": "http://purl.org/dc/terms/hasVersion",
+      "rdf_term": "http://www.w3.org/ns/dcat#hasVersion",
       "rdf_type": "uri",
       "title": "Has Version"
     },
