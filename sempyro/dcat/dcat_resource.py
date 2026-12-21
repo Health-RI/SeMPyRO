@@ -259,7 +259,7 @@ class DCATResource(RDFModel, metaclass=ABCMeta):
         default=None,
         description="This resource has a more specific, versioned resource",
         json_schema_extra={
-            "rdf_term": DCTERMS.hasVersion,
+            "rdf_term": DCATv3.hasVersion,
             "rdf_type": "uri"
         }
     )

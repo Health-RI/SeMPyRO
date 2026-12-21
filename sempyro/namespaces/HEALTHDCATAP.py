@@ -44,6 +44,7 @@ class HEALTHDCATAP(DefinedNamespace):
     analytics: URIRef
     hasCodeValues: URIRef
     hasCodingSystem: URIRef
+    hasVariables: URIRef
     hdab: URIRef
     healthCategory: URIRef
     healthTheme: URIRef
@@ -52,8 +53,8 @@ class HEALTHDCATAP(DefinedNamespace):
     numberOfRecords: URIRef
     numberOfUniqueIndividuals: URIRef
     populationCoverage: URIRef
-    publisherType: URIRef
-    publisherNote: URIRef
+    publishernote: URIRef
+    publishertype: URIRef
     retentionPeriod: URIRef
 
     _NS = Namespace("http://healthdataportal.eu/ns/health#")

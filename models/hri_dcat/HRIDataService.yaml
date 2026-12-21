@@ -26,9 +26,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Generation is the completion of production of a new entity 
-          by an activity. This entity did not exist before generation and 
-          becomes available for usage after this generation.
+        description: Generation is the completion of production of a new entity by
+          an activity. This entity did not exist before generation and becomes available
+          for usage after this generation.
         rdf_term: http://www.w3.org/ns/prov#generated
         rdf_type: uri
         title: Generated
@@ -43,11 +43,10 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: An activity association is an assignment of responsibility 
-          to an agent for an activity, indicating that the agent had a role in 
-          the activity. It further allows for a plan to be specified, which is 
-          the plan intended by the agent to achieve some goals in the context of
-          this activity.
+        description: An activity association is an assignment of responsibility to
+          an agent for an activity, indicating that the agent had a role in the activity.
+          It further allows for a plan to be specified, which is the plan intended
+          by the agent to achieve some goals in the context of this activity.
         rdf_term: http://www.w3.org/ns/prov#qualifiedQuotation
         rdf_type: uri
         title: Qualifiedassociation
@@ -58,11 +57,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An activity association is an assignment of responsibility 
-          to an agent for an activity, indicating that the agent had a role in 
-          the activity. It further allows for a plan to be specified, which is 
-          the plan intended by the agent to achieve some goals in the context of
-          this activity.
+        description: An activity association is an assignment of responsibility to
+          an agent for an activity, indicating that the agent had a role in the activity.
+          It further allows for a plan to be specified, which is the plan intended
+          by the agent to achieve some goals in the context of this activity.
         rdf_term: http://www.w3.org/ns/prov#wasAssociatedWith
         rdf_type: uri
         title: Wasassociatedwith
@@ -71,12 +69,11 @@ $defs:
         - $ref: '#/$defs/End'
         - type: 'null'
         default:
-        description: End is when an activity is deemed to have been ended by an 
-          entity, known as trigger. The activity no longer exists after its end.
-          Any usage, generation, or invalidation involving an activity precedes 
-          the activity's end. An end may refer to a trigger entity that 
-          terminated the activity, or to an activity, known as ender that 
-          generated the trigger.
+        description: End is when an activity is deemed to have been ended by an entity,
+          known as trigger. The activity no longer exists after its end. Any usage,
+          generation, or invalidation involving an activity precedes the activity's
+          end. An end may refer to a trigger entity that terminated the activity,
+          or to an activity, known as ender that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#qualifiedEnd
         rdf_type: http://www.w3.org/ns/prov#End
       wasEndedBy:
@@ -86,12 +83,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: End is when an activity is deemed to have been ended by an 
-          entity, known as trigger. The activity no longer exists after its end.
-          Any usage, generation, or invalidation involving an activity precedes 
-          the activity's end. An end may refer to a trigger entity that 
-          terminated the activity, or to an activity, known as ender that 
-          generated the trigger.
+        description: End is when an activity is deemed to have been ended by an entity,
+          known as trigger. The activity no longer exists after its end. Any usage,
+          generation, or invalidation involving an activity precedes the activity's
+          end. An end may refer to a trigger entity that terminated the activity,
+          or to an activity, known as ender that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#wasEndedBy
         rdf_type: uri
         title: Wasendedby
@@ -104,9 +100,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Usage is the beginning of utilizing an entity by an 
-          activity. Before usage, the activity had not begun to utilize this 
-          entity and could not have been affected by the entity.
+        description: Usage is the beginning of utilizing an entity by an activity.
+          Before usage, the activity had not begun to utilize this entity and could
+          not have been affected by the entity.
         rdf_term: http://www.w3.org/ns/prov#qualifiedUsage
         rdf_type: uri
         title: Qualifiedusage
@@ -117,9 +113,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Usage is the beginning of utilizing an entity by an 
-          activity. Before usage, the activity had not begun to utilize this 
-          entity and could not have been affected by the entity.
+        description: Usage is the beginning of utilizing an entity by an activity.
+          Before usage, the activity had not begun to utilize this entity and could
+          not have been affected by the entity.
         rdf_term: http://www.w3.org/ns/prov#used
         rdf_type: uri
         title: Used
@@ -132,10 +128,10 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Invalidation is the start of the destruction, cessation, or
-          expiry of an existing entity by an activity. The entity is no longer 
-          available for use (or further invalidation) after invalidation. Any 
-          generation or usage of an entity precedes its invalidation.
+        description: Invalidation is the start of the destruction, cessation, or expiry
+          of an existing entity by an activity. The entity is no longer available
+          for use (or further invalidation) after invalidation. Any generation or
+          usage of an entity precedes its invalidation.
         rdf_term: http://www.w3.org/ns/prov#invalidated
         rdf_type: uri
         title: Invalidated
@@ -145,12 +141,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: End is when an activity is deemed to have been ended by an 
-          entity, known as trigger. The activity no longer exists after its end.
-          Any usage, generation, or invalidation involving an activity precedes 
-          the activity's end. An end may refer to a trigger entity that 
-          terminated the activity, or to an activity, known as ender that 
-          generated the trigger.
+        description: End is when an activity is deemed to have been ended by an entity,
+          known as trigger. The activity no longer exists after its end. Any usage,
+          generation, or invalidation involving an activity precedes the activity's
+          end. An end may refer to a trigger entity that terminated the activity,
+          or to an activity, known as ender that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#endedAtTime
         rdf_type: xsd:dateTime
         title: Endedattime
@@ -159,12 +154,11 @@ $defs:
         - $ref: '#/$defs/Start'
         - type: 'null'
         default:
-        description: Start is when an activity is deemed to have been started by
-          an entity, known as trigger. The activity did not exist before its 
-          start. Any usage, generation, or invalidation involving an activity 
-          follows the activity's start. A start may refer to a trigger entity 
-          that set off the activity, or to an activity, known as starter, that 
-          generated the trigger.
+        description: Start is when an activity is deemed to have been started by an
+          entity, known as trigger. The activity did not exist before its start. Any
+          usage, generation, or invalidation involving an activity follows the activity's
+          start. A start may refer to a trigger entity that set off the activity,
+          or to an activity, known as starter, that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#qualifiedStart
         rdf_type: http://www.w3.org/ns/prov#Start
       wasInformedBy:
@@ -176,8 +170,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Communication is the exchange of an entity by two 
-          activities, one activity using the entity generated by the other.
+        description: Communication is the exchange of an entity by two activities,
+          one activity using the entity generated by the other.
         rdf_term: http://www.w3.org/ns/prov#wasInformedBy
         rdf_type: uri
         title: Wasinformedby
@@ -188,12 +182,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Start is when an activity is deemed to have been started by
-          an entity, known as trigger. The activity did not exist before its 
-          start. Any usage, generation, or invalidation involving an activity 
-          follows the activity's start. A start may refer to a trigger entity 
-          that set off the activity, or to an activity, known as starter, that 
-          generated the trigger.
+        description: Start is when an activity is deemed to have been started by an
+          entity, known as trigger. The activity did not exist before its start. Any
+          usage, generation, or invalidation involving an activity follows the activity's
+          start. A start may refer to a trigger entity that set off the activity,
+          or to an activity, known as starter, that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#wasStartedBy
         rdf_type: uri
         title: Wasstartedby
@@ -203,12 +196,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Start is when an activity is deemed to have been started by
-          an entity, known as trigger. The activity did not exist before its 
-          start. Any usage, generation, or invalidation involving an activity 
-          follows the activity's start. A start may refer to a trigger entity 
-          that set off the activity, or to an activity, known as starter, that 
-          generated the trigger.
+        description: Start is when an activity is deemed to have been started by an
+          entity, known as trigger. The activity did not exist before its start. Any
+          usage, generation, or invalidation involving an activity follows the activity's
+          start. A start may refer to a trigger entity that set off the activity,
+          or to an activity, known as starter, that generated the trigger.
         rdf_term: http://www.w3.org/ns/prov#startedAtTime
         rdf_type: xsd:dateTime
         title: Startedattime
@@ -221,8 +213,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Communication is the exchange of an entity by two 
-          activities, one activity using the entity generated by the other.
+        description: Communication is the exchange of an entity by two activities,
+          one activity using the entity generated by the other.
         rdf_term: http://www.w3.org/ns/prov#qualifiedCommunication
         rdf_type: uri
         title: Qualifiedcommunication
@@ -235,10 +227,10 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Influence is the capacity of an entity, activity, or agent 
-          to have an effect on the character, development, or behavior of 
-          another by means of usage, start, end, generation, invalidation, 
-          communication, derivation, attribution, association, or delegation.
+        description: Influence is the capacity of an entity, activity, or agent to
+          have an effect on the character, development, or behavior of another by
+          means of usage, start, end, generation, invalidation, communication, derivation,
+          attribution, association, or delegation.
         rdf_term: http://www.w3.org/ns/prov#wasInfluencedBy
         rdf_type: uri
         title: Wasinfluencedby
@@ -251,10 +243,10 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Influence is the capacity of an entity, activity, or agent 
-          to have an effect on the character, development, or behavior of 
-          another by means of usage, start, end, generation, invalidation, 
-          communication, derivation, attribution, association, or delegation.
+        description: Influence is the capacity of an entity, activity, or agent to
+          have an effect on the character, development, or behavior of another by
+          means of usage, start, end, generation, invalidation, communication, derivation,
+          attribution, association, or delegation.
         rdf_term: http://www.w3.org/ns/prov#qualifiedInfluence
         rdf_type: uri
         title: Qualifiedinfluence
@@ -265,11 +257,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A location can be an identifiable geographic place (ISO 
-          19112), but it can also be a non-geographic place such as a directory,
-          row, or column. As such, there are numerous ways in which location can
-          be expressed, such as by a coordinate, address, landmark, and so 
-          forth.
+        description: A location can be an identifiable geographic place (ISO 19112),
+          but it can also be a non-geographic place such as a directory, row, or column.
+          As such, there are numerous ways in which location can be expressed, such
+          as by a coordinate, address, landmark, and so forth.
         rdf_term: http://www.w3.org/ns/prov#atLocation
         rdf_type: uri
         title: Atlocation
@@ -309,8 +300,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A personal mailbox, ie. an Internet mailbox associated with
-          exactly one owner, the first owner of this mailbox.
+        description: A personal mailbox, ie. an Internet mailbox associated with exactly
+          one owner, the first owner of this mailbox.
         rdf_term: http://xmlns.com/foaf/0.1/mbox
         rdf_type: uri
         title: Mbox
@@ -321,8 +312,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A webpage that either allows to make contact (i.e. a 
-          webform) or the information contains how to get into contact.
+        description: A webpage that either allows to make contact (i.e. a webform)
+          or the information contains how to get into contact.
         rdf_term: http://xmlns.com/foaf/0.1/homepage
         rdf_type: uri
         title: Homepage
@@ -349,8 +340,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A plan is an entity that represents a set of actions or 
-          steps intended by one or more agents to achieve some goals.
+        description: A plan is an entity that represents a set of actions or steps
+          intended by one or more agents to achieve some goals.
         rdf_term: http://www.w3.org/ns/prov#hadPlan
         rdf_type: uri
         title: Hadplan
@@ -361,9 +352,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A role is the function of an entity or agent with respect 
-          to an activity, in the context of a usage, generation, invalidation, 
-          association, start, and end.
+        description: A role is the function of an entity or agent with respect to
+          an activity, in the context of a usage, generation, invalidation, association,
+          start, and end.
         rdf_term: http://www.w3.org/ns/prov#hadRole
         rdf_type: uri
         title: Hadrole
@@ -374,11 +365,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The prov:agent property references an prov:Agent which 
-          influenced a resource. This property applies to an 
-          prov:AgentInfluence, which is given by a subproperty of 
-          prov:qualifiedInfluence from the influenced prov:Entity, prov:Activity
-          or prov:Agent.
+        description: The prov:agent property references an prov:Agent which influenced
+          a resource. This property applies to an prov:AgentInfluence, which is given
+          by a subproperty of prov:qualifiedInfluence from the influenced prov:Entity,
+          prov:Activity or prov:Agent.
         rdf_term: http://www.w3.org/ns/prov#Agent
         rdf_type: uri
         title: Agent
@@ -399,8 +389,8 @@ $defs:
         - $ref: '#/$defs/Agent'
         - type: 'null'
         default:
-        description: The prov:agent property references an prov:Agent which 
-          influenced a resource.
+        description: The prov:agent property references an prov:Agent which influenced
+          a resource.
         rdf_term: http://www.w3.org/ns/prov#agent
         rdf_type: uri
         title: Agent
@@ -411,8 +401,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The function of an entity or agent with respect to another 
-          entity or resource.
+        description: The function of an entity or agent with respect to another entity
+          or resource.
         rdf_term: http://www.w3.org/ns/dcat#hadRole
         rdf_type: uri
         title: Role
@@ -424,10 +414,10 @@ $defs:
     $ontology: http://spdx.org/rdf/terms/2.3
     $prefix: spdx
     additionalProperties: false
-    description: "A Checksum is value that allows the contents of a file to be authenticated.\
-      \ \nEven small changes to the content of the file will change its checksum.\
-      \ \nThis class allows the results of a variety of checksum and cryptographic
-      message digest algorithms to be \nrepresented."
+    description: "A Checksum is value that allows the contents of a file to be authenticated.
+      \nEven small changes to the content of the file will change its checksum. \n
+      This class allows the results of a variety of checksum and cryptographic message
+      digest algorithms to be \nrepresented."
     properties:
       algorithm:
         description: The algorithm used to produce the subject Checksum.
@@ -441,8 +431,8 @@ $defs:
         anyOf:
         - type: string
         - $ref: '#/$defs/LiteralField'
-        description: A lower case hexadecimal encoded digest value produced 
-          using a specific algorithm.
+        description: A lower case hexadecimal encoded digest value produced using
+          a specific algorithm.
         rdf_term: http://spdx.org/rdf/terms#checksumValue
         rdf_type: xsd:hexBinary
         title: Checksum Value
@@ -457,16 +447,16 @@ $defs:
     $ontology: https://www.w3.org/TR/vocab-dcat-3/
     $prefix: dcat
     additionalProperties: false
-    description: A collection of operations that provides access to one or more 
-      datasets or data processing functions.
+    description: A collection of operations that provides access to one or more datasets
+      or data processing functions.
     properties:
       access_rights:
         anyOf:
         - $ref: '#/$defs/AccessRights'
         - type: 'null'
         default:
-        description: Information about who can access the resource or an 
-          indication of its security status.
+        description: Information about who can access the resource or an indication
+          of its security status.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
       conforms_to:
@@ -476,8 +466,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An established standard to which the described resource 
-          conforms.
+        description: An established standard to which the described resource conforms.
         rdf_term: http://purl.org/dc/terms/conformsTo
         rdf_type: uri
         title: Conforms To
@@ -493,8 +482,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relevant contact information for the cataloged resource. 
-          Use of vCard is recommended
+        description: Relevant contact information for the cataloged resource. Use
+          of vCard is recommended
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
@@ -510,9 +499,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The entity responsible for producing the resource. 
-          Resources of type foaf:Agent are recommended as values for this 
-          property.
+        description: The entity responsible for producing the resource. Resources
+          of type foaf:Agent are recommended as values for this property.
         rdf_term: http://purl.org/dc/terms/creator
         rdf_type: uri
         title: Creator
@@ -535,8 +523,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that is included either physically or 
-          logically in the described resource.
+        description: A related resource that is included either physically or logically
+          in the described resource.
         rdf_term: http://purl.org/dc/terms/hasPart
         rdf_type: uri
         title: Has Part
@@ -545,8 +533,8 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the resource.
+        description: An ODRL conformant policy expressing the rights associated with
+          the resource.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       identifier:
@@ -558,8 +546,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A unique identifier of the resource being described or 
-          cataloged.
+        description: A unique identifier of the resource being described or cataloged.
         rdf_term: http://purl.org/dc/terms/identifier
         rdf_type: rdfs_literal
         title: Identifier
@@ -572,8 +559,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource, such as a publication, that references,
-          cites, or otherwise points to the cataloged resource.
+        description: A related resource, such as a publication, that references, cites,
+          or otherwise points to the cataloged resource.
         rdf_term: http://purl.org/dc/terms/isReferencedBy
         rdf_type: uri
         title: Is Referenced By
@@ -597,9 +584,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A Web page that can be navigated to in a Web browser to 
-          gain access to the catalog, a dataset, its distributions and/or 
-          additional information.
+        description: A Web page that can be navigated to in a Web browser to gain
+          access to the catalog, a dataset, its distributions and/or additional information.
         rdf_term: http://www.w3.org/ns/dcat#landingPage
         rdf_type: uri
         title: Landing Page
@@ -610,8 +596,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the resource is made 
-          available.
+        description: A legal document under which the resource is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -624,10 +609,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A language of the resource. This refers to the natural 
-          language used for textual metadata (i.e., titles, descriptions, etc.) 
-          of a cataloged resource (i.e., dataset or service) or the textual 
-          values of a dataset distribution
+        description: A language of the resource. This refers to the natural language
+          used for textual metadata (i.e., titles, descriptions, etc.) of a cataloged
+          resource (i.e., dataset or service) or the textual values of a dataset distribution
         rdf_term: http://purl.org/dc/terms/language
         rdf_type: uri
         title: Language
@@ -640,8 +624,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A resource with an unspecified relationship to the 
-          cataloged resource.
+        description: A resource with an unspecified relationship to the cataloged
+          resource.
         rdf_term: http://purl.org/dc/terms/relation
         rdf_type: uri
         title: Relation
@@ -653,10 +637,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about rights held in and over the distribution.
-          Recommended practice is to refer to a rights statement with a URI. If 
-          this is not possible or feasible, a literal value (name, label, or 
-          short text) may be provided.
+        description: Information about rights held in and over the distribution. Recommended
+          practice is to refer to a rights statement with a URI. If this is not possible
+          or feasible, a literal value (name, label, or short text) may be provided.
         rdf_term: http://purl.org/dc/terms/rights
         rdf_type: uri
         title: Rights
@@ -669,8 +652,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to a description of a relationship with another 
-          resource
+        description: Link to a description of a relationship with another resource
         rdf_term: http://www.w3.org/ns/dcat#qualifiedRelation
         rdf_type: uri
         title: Qualified Relation
@@ -698,8 +680,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          resource.
+        description: Date of formal issuance (e.g., publication) of the resource.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
@@ -712,8 +693,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A main category of the resource. A resource can have 
-          multiple themes.
+        description: A main category of the resource. A resource can have multiple
+          themes.
         rdf_term: http://www.w3.org/ns/dcat#theme
         rdf_type: uri
         title: Theme
@@ -749,8 +730,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the resource was changed, updated
-          or modified.
+        description: Most recent date on which the resource was changed, updated or
+          modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -763,8 +744,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to an Agent having some form of responsibility for the
-          resource
+        description: Link to an Agent having some form of responsibility for the resource
         rdf_term: http://www.w3.org/ns/prov#qualifiedAttribution
         rdf_type: uri
         title: Qualified Attribution
@@ -775,8 +755,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This resource has a more specific, versioned resource with 
-          equivalent content [PAV].
+        description: This resource has a more specific, versioned resource with equivalent
+          content [PAV].
         rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
         rdf_type: uri
         title: Has Current Version
@@ -790,7 +770,7 @@ $defs:
         - type: 'null'
         default:
         description: This resource has a more specific, versioned resource
-        rdf_term: http://purl.org/dc/terms/hasVersion
+        rdf_term: http://www.w3.org/ns/dcat#hasVersion
         rdf_type: uri
         title: Has Version
       previous_version:
@@ -811,8 +791,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A related resource that is supplanted, displaced, or 
-          superseded by the described resource
+        description: A related resource that is supplanted, displaced, or superseded
+          by the described resource
         rdf_term: http://purl.org/dc/terms/replaces
         rdf_type: uri
         title: Replaces
@@ -821,8 +801,8 @@ $defs:
         - $ref: '#/$defs/Status'
         - type: 'null'
         default:
-        description: The status of the resource in the context of a particular 
-          workflow process [VOCAB-ADMS].
+        description: The status of the resource in the context of a particular workflow
+          process [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#status
         rdf_type: uri
       version:
@@ -844,8 +824,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of changes between this version and the 
-          previous version of the resource [VOCAB-ADMS].
+        description: A description of changes between this version and the previous
+          version of the resource [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#versionNotes
         rdf_type: rdfs_literal
         title: Version Notes
@@ -856,8 +836,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The first resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The first resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#first
         rdf_type: uri
         title: First
@@ -868,8 +848,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The last resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The last resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#last
         rdf_type: uri
         title: Last
@@ -882,8 +862,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The previous resource (before the current one) in an 
-          ordered collection or series of resources.
+        description: The previous resource (before the current one) in an ordered
+          collection or series of resources.
         rdf_term: http://www.w3.org/ns/dcat#prev
         rdf_type: uri
         title: Previous
@@ -924,14 +904,14 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of the services available via the end-points,
-          including their operations, parameters etc.
+        description: A description of the services available via the end-points, including
+          their operations, parameters etc.
         rdf_term: http://www.w3.org/ns/dcat#endpointDescription
         rdf_type: uri
         title: Endpoint Description
       endpoint_url:
-        description: The root location or primary endpoint of the service (a 
-          Web-resolvable IRI).
+        description: The root location or primary endpoint of the service (a Web-resolvable
+          IRI).
         items:
           anyOf:
           - format: uri
@@ -977,8 +957,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about who can access the dataset and under what
-          conditions.
+        description: Information about who can access the dataset and under what conditions.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
         title: Access Rights
@@ -991,8 +970,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: An established standard to which the described resource 
-          conforms.
+        description: An established standard to which the described resource conforms.
         rdf_term: http://purl.org/dc/terms/conformsTo
         rdf_type: uri
         title: Conforms To
@@ -1008,8 +986,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relevant contact information for the cataloged resource. 
-          Use of vCard is recommended
+        description: Relevant contact information for the cataloged resource. Use
+          of vCard is recommended
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
@@ -1025,9 +1003,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The entity responsible for producing the resource. 
-          Resources of type foaf:Agent are recommended as values for this 
-          property.
+        description: The entity responsible for producing the resource. Resources
+          of type foaf:Agent are recommended as values for this property.
         rdf_term: http://purl.org/dc/terms/creator
         rdf_type: uri
         title: Creator
@@ -1050,8 +1027,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that is included either physically or 
-          logically in the described resource.
+        description: A related resource that is included either physically or logically
+          in the described resource.
         rdf_term: http://purl.org/dc/terms/hasPart
         rdf_type: uri
         title: Has Part
@@ -1060,8 +1037,8 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the resource.
+        description: An ODRL conformant policy expressing the rights associated with
+          the resource.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       identifier:
@@ -1073,8 +1050,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A unique identifier of the resource being described or 
-          cataloged.
+        description: A unique identifier of the resource being described or cataloged.
         rdf_term: http://purl.org/dc/terms/identifier
         rdf_type: rdfs_literal
         title: Identifier
@@ -1087,8 +1063,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource, such as a publication, that references,
-          cites, or otherwise points to the cataloged resource.
+        description: A related resource, such as a publication, that references, cites,
+          or otherwise points to the cataloged resource.
         rdf_term: http://purl.org/dc/terms/isReferencedBy
         rdf_type: uri
         title: Is Referenced By
@@ -1112,9 +1088,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A Web page that can be navigated to in a Web browser to 
-          gain access to the catalog, a dataset, its distributions and/or 
-          additional information.
+        description: A Web page that can be navigated to in a Web browser to gain
+          access to the catalog, a dataset, its distributions and/or additional information.
         rdf_term: http://www.w3.org/ns/dcat#landingPage
         rdf_type: uri
         title: Landing Page
@@ -1125,8 +1100,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the resource is made 
-          available.
+        description: A legal document under which the resource is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -1139,10 +1113,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A language of the resource. This refers to the natural 
-          language used for textual metadata (i.e., titles, descriptions, etc.) 
-          of a cataloged resource (i.e., dataset or service) or the textual 
-          values of a dataset distribution
+        description: A language of the resource. This refers to the natural language
+          used for textual metadata (i.e., titles, descriptions, etc.) of a cataloged
+          resource (i.e., dataset or service) or the textual values of a dataset distribution
         rdf_term: http://purl.org/dc/terms/language
         rdf_type: uri
         title: Language
@@ -1155,8 +1128,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A resource with an unspecified relationship to the 
-          cataloged resource.
+        description: A resource with an unspecified relationship to the cataloged
+          resource.
         rdf_term: http://purl.org/dc/terms/relation
         rdf_type: uri
         title: Relation
@@ -1168,10 +1141,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about rights held in and over the distribution.
-          Recommended practice is to refer to a rights statement with a URI. If 
-          this is not possible or feasible, a literal value (name, label, or 
-          short text) may be provided.
+        description: Information about rights held in and over the distribution. Recommended
+          practice is to refer to a rights statement with a URI. If this is not possible
+          or feasible, a literal value (name, label, or short text) may be provided.
         rdf_term: http://purl.org/dc/terms/rights
         rdf_type: uri
         title: Rights
@@ -1184,8 +1156,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to a description of a relationship with another 
-          resource
+        description: Link to a description of a relationship with another resource
         rdf_term: http://www.w3.org/ns/dcat#qualifiedRelation
         rdf_type: uri
         title: Qualified Relation
@@ -1213,8 +1184,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          resource.
+        description: Date of formal issuance (e.g., publication) of the resource.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
@@ -1227,8 +1197,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A main category of the resource. A resource can have 
-          multiple themes.
+        description: A main category of the resource. A resource can have multiple
+          themes.
         rdf_term: http://www.w3.org/ns/dcat#theme
         rdf_type: uri
         title: Theme
@@ -1264,8 +1234,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the resource was changed, updated
-          or modified.
+        description: Most recent date on which the resource was changed, updated or
+          modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -1278,8 +1248,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to an Agent having some form of responsibility for the
-          resource
+        description: Link to an Agent having some form of responsibility for the resource
         rdf_term: http://www.w3.org/ns/prov#qualifiedAttribution
         rdf_type: uri
         title: Qualified Attribution
@@ -1290,8 +1259,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This resource has a more specific, versioned resource with 
-          equivalent content [PAV].
+        description: This resource has a more specific, versioned resource with equivalent
+          content [PAV].
         rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
         rdf_type: uri
         title: Has Current Version
@@ -1305,7 +1274,7 @@ $defs:
         - type: 'null'
         default:
         description: This resource has a more specific, versioned resource
-        rdf_term: http://purl.org/dc/terms/hasVersion
+        rdf_term: http://www.w3.org/ns/dcat#hasVersion
         rdf_type: uri
         title: Has Version
       previous_version:
@@ -1326,8 +1295,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A related resource that is supplanted, displaced, or 
-          superseded by the described resource
+        description: A related resource that is supplanted, displaced, or superseded
+          by the described resource
         rdf_term: http://purl.org/dc/terms/replaces
         rdf_type: uri
         title: Replaces
@@ -1336,8 +1305,8 @@ $defs:
         - $ref: '#/$defs/Status'
         - type: 'null'
         default:
-        description: The status of the resource in the context of a particular 
-          workflow process [VOCAB-ADMS].
+        description: The status of the resource in the context of a particular workflow
+          process [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#status
         rdf_type: uri
       version:
@@ -1359,8 +1328,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of changes between this version and the 
-          previous version of the resource [VOCAB-ADMS].
+        description: A description of changes between this version and the previous
+          version of the resource [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#versionNotes
         rdf_type: rdfs_literal
         title: Version Notes
@@ -1371,8 +1340,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The first resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The first resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#first
         rdf_type: uri
         title: First
@@ -1383,8 +1352,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The last resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The last resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#last
         rdf_type: uri
         title: Last
@@ -1397,8 +1366,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The previous resource (before the current one) in an 
-          ordered collection or series of resources.
+        description: The previous resource (before the current one) in an ordered
+          collection or series of resources.
         rdf_term: http://www.w3.org/ns/dcat#prev
         rdf_type: uri
         title: Previous
@@ -1473,8 +1442,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Minimum spatial separation resolvable in a dataset, 
-          measured in meters.
+        description: Minimum spatial separation resolvable in a dataset, measured
+          in meters.
         rdf_term: http://www.w3.org/ns/dcat#spatialResolutionInMeters
         rdf_type: xsd:decimal
         title: Spatial Resolution
@@ -1499,8 +1468,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: An activity that generated, or provides the business 
-          context for, the creation of the dataset.
+        description: An activity that generated, or provides the business context
+          for, the creation of the dataset.
         rdf_term: http://www.w3.org/ns/prov#wasGeneratedBy
         rdf_type: uri
         title: Was Generated By
@@ -1513,8 +1482,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The legislation that mandates the creation or management of
-          the dataset.
+        description: The legislation that mandates the creation or management of the
+          dataset.
         rdf_term: http://data.europa.eu/r5r/applicableLegislation
         rdf_type: uri
         title: Applicable Legislation
@@ -1540,16 +1509,16 @@ $defs:
     $ontology: https://www.w3.org/TR/vocab-dcat-3/
     $prefix: dcat
     additionalProperties: false
-    description: A collection of datasets that are published separately, but 
-      share some characteristics that group them
+    description: A collection of datasets that are published separately, but share
+      some characteristics that group them
     properties:
       access_rights:
         anyOf:
         - $ref: '#/$defs/AccessRights'
         - type: 'null'
         default:
-        description: Information about who can access the resource or an 
-          indication of its security status.
+        description: Information about who can access the resource or an indication
+          of its security status.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
       conforms_to:
@@ -1559,8 +1528,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An established standard to which the described resource 
-          conforms.
+        description: An established standard to which the described resource conforms.
         rdf_term: http://purl.org/dc/terms/conformsTo
         rdf_type: uri
         title: Conforms To
@@ -1576,8 +1544,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relevant contact information for the cataloged resource. 
-          Use of vCard is recommended
+        description: Relevant contact information for the cataloged resource. Use
+          of vCard is recommended
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
@@ -1593,9 +1561,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The entity responsible for producing the resource. 
-          Resources of type foaf:Agent are recommended as values for this 
-          property.
+        description: The entity responsible for producing the resource. Resources
+          of type foaf:Agent are recommended as values for this property.
         rdf_term: http://purl.org/dc/terms/creator
         rdf_type: uri
         title: Creator
@@ -1618,8 +1585,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that is included either physically or 
-          logically in the described resource.
+        description: A related resource that is included either physically or logically
+          in the described resource.
         rdf_term: http://purl.org/dc/terms/hasPart
         rdf_type: uri
         title: Has Part
@@ -1628,8 +1595,8 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the resource.
+        description: An ODRL conformant policy expressing the rights associated with
+          the resource.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       identifier:
@@ -1641,8 +1608,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A unique identifier of the resource being described or 
-          cataloged.
+        description: A unique identifier of the resource being described or cataloged.
         rdf_term: http://purl.org/dc/terms/identifier
         rdf_type: rdfs_literal
         title: Identifier
@@ -1655,8 +1621,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource, such as a publication, that references,
-          cites, or otherwise points to the cataloged resource.
+        description: A related resource, such as a publication, that references, cites,
+          or otherwise points to the cataloged resource.
         rdf_term: http://purl.org/dc/terms/isReferencedBy
         rdf_type: uri
         title: Is Referenced By
@@ -1680,9 +1646,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A Web page that can be navigated to in a Web browser to 
-          gain access to the catalog, a dataset, its distributions and/or 
-          additional information.
+        description: A Web page that can be navigated to in a Web browser to gain
+          access to the catalog, a dataset, its distributions and/or additional information.
         rdf_term: http://www.w3.org/ns/dcat#landingPage
         rdf_type: uri
         title: Landing Page
@@ -1693,8 +1658,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the resource is made 
-          available.
+        description: A legal document under which the resource is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -1707,10 +1671,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A language of the resource. This refers to the natural 
-          language used for textual metadata (i.e., titles, descriptions, etc.) 
-          of a cataloged resource (i.e., dataset or service) or the textual 
-          values of a dataset distribution
+        description: A language of the resource. This refers to the natural language
+          used for textual metadata (i.e., titles, descriptions, etc.) of a cataloged
+          resource (i.e., dataset or service) or the textual values of a dataset distribution
         rdf_term: http://purl.org/dc/terms/language
         rdf_type: uri
         title: Language
@@ -1723,8 +1686,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A resource with an unspecified relationship to the 
-          cataloged resource.
+        description: A resource with an unspecified relationship to the cataloged
+          resource.
         rdf_term: http://purl.org/dc/terms/relation
         rdf_type: uri
         title: Relation
@@ -1736,10 +1699,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about rights held in and over the distribution.
-          Recommended practice is to refer to a rights statement with a URI. If 
-          this is not possible or feasible, a literal value (name, label, or 
-          short text) may be provided.
+        description: Information about rights held in and over the distribution. Recommended
+          practice is to refer to a rights statement with a URI. If this is not possible
+          or feasible, a literal value (name, label, or short text) may be provided.
         rdf_term: http://purl.org/dc/terms/rights
         rdf_type: uri
         title: Rights
@@ -1752,8 +1714,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to a description of a relationship with another 
-          resource
+        description: Link to a description of a relationship with another resource
         rdf_term: http://www.w3.org/ns/dcat#qualifiedRelation
         rdf_type: uri
         title: Qualified Relation
@@ -1781,8 +1742,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          resource.
+        description: Date of formal issuance (e.g., publication) of the resource.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
@@ -1795,8 +1755,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A main category of the resource. A resource can have 
-          multiple themes.
+        description: A main category of the resource. A resource can have multiple
+          themes.
         rdf_term: http://www.w3.org/ns/dcat#theme
         rdf_type: uri
         title: Theme
@@ -1832,8 +1792,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the resource was changed, updated
-          or modified.
+        description: Most recent date on which the resource was changed, updated or
+          modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -1846,8 +1806,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to an Agent having some form of responsibility for the
-          resource
+        description: Link to an Agent having some form of responsibility for the resource
         rdf_term: http://www.w3.org/ns/prov#qualifiedAttribution
         rdf_type: uri
         title: Qualified Attribution
@@ -1858,8 +1817,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This resource has a more specific, versioned resource with 
-          equivalent content [PAV].
+        description: This resource has a more specific, versioned resource with equivalent
+          content [PAV].
         rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
         rdf_type: uri
         title: Has Current Version
@@ -1873,7 +1832,7 @@ $defs:
         - type: 'null'
         default:
         description: This resource has a more specific, versioned resource
-        rdf_term: http://purl.org/dc/terms/hasVersion
+        rdf_term: http://www.w3.org/ns/dcat#hasVersion
         rdf_type: uri
         title: Has Version
       previous_version:
@@ -1894,8 +1853,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A related resource that is supplanted, displaced, or 
-          superseded by the described resource
+        description: A related resource that is supplanted, displaced, or superseded
+          by the described resource
         rdf_term: http://purl.org/dc/terms/replaces
         rdf_type: uri
         title: Replaces
@@ -1904,8 +1863,8 @@ $defs:
         - $ref: '#/$defs/Status'
         - type: 'null'
         default:
-        description: The status of the resource in the context of a particular 
-          workflow process [VOCAB-ADMS].
+        description: The status of the resource in the context of a particular workflow
+          process [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#status
         rdf_type: uri
       version:
@@ -1927,8 +1886,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of changes between this version and the 
-          previous version of the resource [VOCAB-ADMS].
+        description: A description of changes between this version and the previous
+          version of the resource [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#versionNotes
         rdf_type: rdfs_literal
         title: Version Notes
@@ -1939,8 +1898,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The first resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The first resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#first
         rdf_type: uri
         title: First
@@ -1951,8 +1910,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The last resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The last resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#last
         rdf_type: uri
         title: Last
@@ -1965,8 +1924,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The previous resource (before the current one) in an 
-          ordered collection or series of resources.
+        description: The previous resource (before the current one) in an ordered
+          collection or series of resources.
         rdf_term: http://www.w3.org/ns/dcat#prev
         rdf_type: uri
         title: Previous
@@ -2009,7 +1968,7 @@ $defs:
     additionalProperties: false
     description: "A specific representation of a dataset. A dataset might be available
       in multiple serializations that may differ\nin various ways, including natural
-      language, media-type or format, schematic organization, temporal and spatial\n\
+      language, media-type or format, schematic organization, temporal and spatial\n
       resolution, level of detail or profiles (which might specify any or all of the
       above)."
     properties:
@@ -2037,8 +1996,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          distribution.
+        description: Date of formal issuance (e.g., publication) of the distribution.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
@@ -2051,8 +2009,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the distribution was changed, 
-          updated or modified.
+        description: Most recent date on which the distribution was changed, updated
+          or modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -2063,8 +2021,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the distribution is made 
-          available.
+        description: A legal document under which the distribution is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -2075,8 +2032,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A rights statement that concerns how the distribution is 
-          accessed.
+        description: A rights statement that concerns how the distribution is accessed.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
         title: Access Rights
@@ -2098,13 +2054,13 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the distribution.
+        description: An ODRL conformant policy expressing the rights associated with
+          the distribution.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       access_url:
-        description: A URL of the resource that gives access to a distribution 
-          of the dataset. E.g., landing page, feed, SPARQL endpoint.
+        description: A URL of the resource that gives access to a distribution of
+          the dataset. E.g., landing page, feed, SPARQL endpoint.
         items:
           format: uri
           minLength: 1
@@ -2124,8 +2080,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A data service that gives access to the distribution of the
-          dataset
+        description: A data service that gives access to the distribution of the dataset
         rdf_term: http://www.w3.org/ns/dcat#accessService
         rdf_type: uri
         title: Access Service
@@ -2138,9 +2093,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The URL of the downloadable file in a given format. E.g., 
-          CSV file or RDF file. The format is indicated by the distribution's 
-          dcterms:format and/or dcat:mediaType
+        description: The URL of the downloadable file in a given format. E.g., CSV
+          file or RDF file. The format is indicated by the distribution's dcterms:format
+          and/or dcat:mediaType
         rdf_term: http://www.w3.org/ns/dcat#downloadURL
         rdf_type: uri
         title: Download Url
@@ -2160,8 +2115,8 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
-        description: Minimum spatial separation resolvable in a dataset 
-          distribution, measured in meters.
+        description: Minimum spatial separation resolvable in a dataset distribution,
+          measured in meters.
         rdf_term: http://www.w3.org/ns/dcat#spatialResolutionInMeters
         rdf_type: xsd:decimal
         title: Spatial Resolution
@@ -2217,9 +2172,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The compression format of the distribution in which the 
-          data is contained in a compressed form, e.g., to reduce the size of 
-          the downloadable file.
+        description: The compression format of the distribution in which the data
+          is contained in a compressed form, e.g., to reduce the size of the downloadable
+          file.
         rdf_term: http://www.w3.org/ns/dcat#compressFormat
         rdf_type: uri
         title: Compression Format
@@ -2230,9 +2185,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The package format of the distribution in which one or more
-          data files are grouped together, e.g., to enable a set of related 
-          files to be downloaded together.
+        description: The package format of the distribution in which one or more data
+          files are grouped together, e.g., to enable a set of related files to be
+          downloaded together.
         rdf_term: http://www.w3.org/ns/dcat#packageFormat
         rdf_type: uri
         title: Packaging Format
@@ -2241,9 +2196,8 @@ $defs:
         - $ref: '#/$defs/Checksum'
         - type: 'null'
         default:
-        description: The checksum property provides a mechanism that can be used
-          to verify that the contents of a file or package have not changed 
-          [SPDX].
+        description: The checksum property provides a mechanism that can be used to
+          verify that the contents of a file or package have not changed [SPDX].
         rdf_term: http://spdx.org/rdf/terms#checksum
         rdf_type: uri
     required:
@@ -2265,8 +2219,8 @@ $defs:
         - $ref: '#/$defs/AccessRights'
         - type: 'null'
         default:
-        description: Information about who can access the resource or an 
-          indication of its security status.
+        description: Information about who can access the resource or an indication
+          of its security status.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
       conforms_to:
@@ -2276,8 +2230,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An established standard to which the described resource 
-          conforms.
+        description: An established standard to which the described resource conforms.
         rdf_term: http://purl.org/dc/terms/conformsTo
         rdf_type: uri
         title: Conforms To
@@ -2293,8 +2246,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relevant contact information for the cataloged resource. 
-          Use of vCard is recommended
+        description: Relevant contact information for the cataloged resource. Use
+          of vCard is recommended
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
@@ -2310,9 +2263,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The entity responsible for producing the resource. 
-          Resources of type foaf:Agent are recommended as values for this 
-          property.
+        description: The entity responsible for producing the resource. Resources
+          of type foaf:Agent are recommended as values for this property.
         rdf_term: http://purl.org/dc/terms/creator
         rdf_type: uri
         title: Creator
@@ -2335,8 +2287,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that is included either physically or 
-          logically in the described resource.
+        description: A related resource that is included either physically or logically
+          in the described resource.
         rdf_term: http://purl.org/dc/terms/hasPart
         rdf_type: uri
         title: Has Part
@@ -2345,8 +2297,8 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the resource.
+        description: An ODRL conformant policy expressing the rights associated with
+          the resource.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       identifier:
@@ -2358,8 +2310,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A unique identifier of the resource being described or 
-          cataloged.
+        description: A unique identifier of the resource being described or cataloged.
         rdf_term: http://purl.org/dc/terms/identifier
         rdf_type: rdfs_literal
         title: Identifier
@@ -2372,8 +2323,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource, such as a publication, that references,
-          cites, or otherwise points to the cataloged resource.
+        description: A related resource, such as a publication, that references, cites,
+          or otherwise points to the cataloged resource.
         rdf_term: http://purl.org/dc/terms/isReferencedBy
         rdf_type: uri
         title: Is Referenced By
@@ -2397,9 +2348,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A Web page that can be navigated to in a Web browser to 
-          gain access to the catalog, a dataset, its distributions and/or 
-          additional information.
+        description: A Web page that can be navigated to in a Web browser to gain
+          access to the catalog, a dataset, its distributions and/or additional information.
         rdf_term: http://www.w3.org/ns/dcat#landingPage
         rdf_type: uri
         title: Landing Page
@@ -2410,8 +2360,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the resource is made 
-          available.
+        description: A legal document under which the resource is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -2424,10 +2373,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A language of the resource. This refers to the natural 
-          language used for textual metadata (i.e., titles, descriptions, etc.) 
-          of a cataloged resource (i.e., dataset or service) or the textual 
-          values of a dataset distribution
+        description: A language of the resource. This refers to the natural language
+          used for textual metadata (i.e., titles, descriptions, etc.) of a cataloged
+          resource (i.e., dataset or service) or the textual values of a dataset distribution
         rdf_term: http://purl.org/dc/terms/language
         rdf_type: uri
         title: Language
@@ -2440,8 +2388,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A resource with an unspecified relationship to the 
-          cataloged resource.
+        description: A resource with an unspecified relationship to the cataloged
+          resource.
         rdf_term: http://purl.org/dc/terms/relation
         rdf_type: uri
         title: Relation
@@ -2453,10 +2401,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about rights held in and over the distribution.
-          Recommended practice is to refer to a rights statement with a URI. If 
-          this is not possible or feasible, a literal value (name, label, or 
-          short text) may be provided.
+        description: Information about rights held in and over the distribution. Recommended
+          practice is to refer to a rights statement with a URI. If this is not possible
+          or feasible, a literal value (name, label, or short text) may be provided.
         rdf_term: http://purl.org/dc/terms/rights
         rdf_type: uri
         title: Rights
@@ -2469,8 +2416,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to a description of a relationship with another 
-          resource
+        description: Link to a description of a relationship with another resource
         rdf_term: http://www.w3.org/ns/dcat#qualifiedRelation
         rdf_type: uri
         title: Qualified Relation
@@ -2498,8 +2444,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          resource.
+        description: Date of formal issuance (e.g., publication) of the resource.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
@@ -2512,8 +2457,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A main category of the resource. A resource can have 
-          multiple themes.
+        description: A main category of the resource. A resource can have multiple
+          themes.
         rdf_term: http://www.w3.org/ns/dcat#theme
         rdf_type: uri
         title: Theme
@@ -2549,8 +2494,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the resource was changed, updated
-          or modified.
+        description: Most recent date on which the resource was changed, updated or
+          modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -2563,8 +2508,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to an Agent having some form of responsibility for the
-          resource
+        description: Link to an Agent having some form of responsibility for the resource
         rdf_term: http://www.w3.org/ns/prov#qualifiedAttribution
         rdf_type: uri
         title: Qualified Attribution
@@ -2575,8 +2519,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This resource has a more specific, versioned resource with 
-          equivalent content [PAV].
+        description: This resource has a more specific, versioned resource with equivalent
+          content [PAV].
         rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
         rdf_type: uri
         title: Has Current Version
@@ -2590,7 +2534,7 @@ $defs:
         - type: 'null'
         default:
         description: This resource has a more specific, versioned resource
-        rdf_term: http://purl.org/dc/terms/hasVersion
+        rdf_term: http://www.w3.org/ns/dcat#hasVersion
         rdf_type: uri
         title: Has Version
       previous_version:
@@ -2611,8 +2555,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A related resource that is supplanted, displaced, or 
-          superseded by the described resource
+        description: A related resource that is supplanted, displaced, or superseded
+          by the described resource
         rdf_term: http://purl.org/dc/terms/replaces
         rdf_type: uri
         title: Replaces
@@ -2621,8 +2565,8 @@ $defs:
         - $ref: '#/$defs/Status'
         - type: 'null'
         default:
-        description: The status of the resource in the context of a particular 
-          workflow process [VOCAB-ADMS].
+        description: The status of the resource in the context of a particular workflow
+          process [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#status
         rdf_type: uri
       version:
@@ -2644,8 +2588,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of changes between this version and the 
-          previous version of the resource [VOCAB-ADMS].
+        description: A description of changes between this version and the previous
+          version of the resource [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#versionNotes
         rdf_type: rdfs_literal
         title: Version Notes
@@ -2656,8 +2600,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The first resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The first resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#first
         rdf_type: uri
         title: First
@@ -2668,8 +2612,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The last resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The last resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#last
         rdf_type: uri
         title: Last
@@ -2682,8 +2626,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The previous resource (before the current one) in an 
-          ordered collection or series of resources.
+        description: The previous resource (before the current one) in an ordered
+          collection or series of resources.
         rdf_term: http://www.w3.org/ns/dcat#prev
         rdf_type: uri
         title: Previous
@@ -2765,11 +2709,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The prov:entity property references an prov:Entity which 
-          influenced a resource. This property applies to an 
-          prov:EntityInfluence, which is given by a subproperty of 
-          prov:qualifiedInfluence from the influenced prov:Entity, prov:Activity
-          or prov:Agent.
+        description: The prov:entity property references an prov:Entity which influenced
+          a resource. This property applies to an prov:EntityInfluence, which is given
+          by a subproperty of prov:qualifiedInfluence from the influenced prov:Entity,
+          prov:Activity or prov:Agent.
         rdf_term: http://www.w3.org/ns/prov#Entity
         rdf_type: uri
         title: Entity
@@ -2780,9 +2723,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A role is the function of an entity or agent with respect 
-          to an activity, in the context of a usage, generation, invalidation, 
-          association, start, and end.
+        description: A role is the function of an entity or agent with respect to
+          an activity, in the context of a usage, generation, invalidation, association,
+          start, and end.
         rdf_term: http://www.w3.org/ns/prov#hadRole
         rdf_type: uri
         title: Hadrole
@@ -2793,10 +2736,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This property is used as part of the qualified influence 
-          pattern. Subclasses of prov:Influence use these subproperties to 
-          reference the resource (Entity, Agent, or Activity) whose influence is
-          being qualified.
+        description: This property is used as part of the qualified influence pattern.
+          Subclasses of prov:Influence use these subproperties to reference the resource
+          (Entity, Agent, or Activity) whose influence is being qualified.
         rdf_term: http://www.w3.org/ns/prov#influencer
         rdf_type: uri
         title: Influencer
@@ -2807,9 +2749,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An activity is something that occurs over a period of time 
-          and acts upon or with entities; it may include consuming, processing, 
-          transforming, modifying, relocating, using, or generating entities.
+        description: An activity is something that occurs over a period of time and
+          acts upon or with entities; it may include consuming, processing, transforming,
+          modifying, relocating, using, or generating entities.
         rdf_term: http://www.w3.org/ns/prov#hadActivity
         rdf_type: uri
         title: Hadactivity
@@ -2819,12 +2761,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The PROV data model is implicitly based on a notion of 
-          instantaneous events (or just events), that mark transitions in the 
-          world. Events include generation, usage, or invalidation of entities, 
-          as well as starting or ending of activities. This notion of event is 
-          not first-class in the data model, but it is useful for explaining its
-          other concepts and its semantics.
+        description: The PROV data model is implicitly based on a notion of instantaneous
+          events (or just events), that mark transitions in the world. Events include
+          generation, usage, or invalidation of entities, as well as starting or ending
+          of activities. This notion of event is not first-class in the data model,
+          but it is useful for explaining its other concepts and its semantics.
         rdf_term: http://www.w3.org/ns/prov#InstantaneousEvent
         rdf_type: xsd:dateTime
         title: Attime
@@ -2835,11 +2776,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A location can be an identifiable geographic place (ISO 
-          19112), but it can also be a non-geographic place such as a directory,
-          row, or column. As such, there are numerous ways in which location can
-          be expressed, such as by a coordinate, address, landmark, and so 
-          forth.
+        description: A location can be an identifiable geographic place (ISO 19112),
+          but it can also be a non-geographic place such as a directory, row, or column.
+          As such, there are numerous ways in which location can be expressed, such
+          as by a coordinate, address, landmark, and so forth.
         rdf_term: http://www.w3.org/ns/prov#atLocation
         rdf_type: uri
         title: Atlocation
@@ -2872,8 +2812,8 @@ $defs:
     $ontology: https://www.w3.org/TR/owl-time/
     $prefix: time
     additionalProperties: false
-    description: Description of date and time structured with separate values 
-      for the various elements of a calendar-clock system
+    description: Description of date and time structured with separate values for
+      the various elements of a calendar-clock system
     properties:
       timeZone:
         anyOf:
@@ -2887,8 +2827,8 @@ $defs:
         rdf_type: uri
         title: Timezone
       unitType:
-        description: The temporal unit which provides the precision of a 
-          date-time value or scale of a temporal extent
+        description: The temporal unit which provides the precision of a date-time
+          value or scale of a temporal extent
         format: uri
         minLength: 1
         rdf_term: http://www.w3.org/2006/time#unitType
@@ -2896,8 +2836,8 @@ $defs:
         title: Unittype
         type: string
       hasTRS:
-        description: The temporal reference system used by a temporal position 
-          or extent description
+        description: The temporal reference system used by a temporal position or
+          extent description
         format: uri
         minLength: 1
         rdf_term: http://www.w3.org/2006/time#hasTRS
@@ -2909,9 +2849,9 @@ $defs:
         - type: string
         - type: 'null'
         default:
-        description: Year position in a calendar-clock system. The range of this
-          property is not specified, so can be replaced by any specific 
-          representation of a calendar year from any calendar.
+        description: Year position in a calendar-clock system. The range of this property
+          is not specified, so can be replaced by any specific representation of a
+          calendar year from any calendar.
         rdf_term: http://www.w3.org/2006/time#year
         rdf_type: xsd:gYear
         title: Year
@@ -2920,9 +2860,9 @@ $defs:
         - type: string
         - type: 'null'
         default:
-        description: Month position in a calendar-clock system. The range of 
-          this property is not specified, so can be replaced by any specific 
-          representation of a calendar month from any calendar.
+        description: Month position in a calendar-clock system. The range of this
+          property is not specified, so can be replaced by any specific representation
+          of a calendar month from any calendar.
         rdf_term: http://www.w3.org/2006/time#month
         rdf_type: xsd:gMonth
         title: Month
@@ -2931,9 +2871,9 @@ $defs:
         - type: string
         - type: 'null'
         default:
-        description: Day position in a calendar-clock system. The range of this 
-          property is not specified, so can be replaced by any specific 
-          representation of a calendar day from any calendar.
+        description: Day position in a calendar-clock system. The range of this property
+          is not specified, so can be replaced by any specific representation of a
+          calendar day from any calendar.
         rdf_term: http://www.w3.org/2006/time#day
         rdf_type: xsd:gDay
         title: Day
@@ -2993,8 +2933,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The day of week, whose value is a member of the class 
-          time:DayOfWeek
+        description: The day of week, whose value is a member of the class time:DayOfWeek
         rdf_term: http://www.w3.org/2006/time#dayOfWeek
         rdf_type: uri
         title: Dayofweek
@@ -3005,8 +2944,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The month of the year, whose value is a member of the class
-          time:MonthOfYear
+        description: The month of the year, whose value is a member of the class time:MonthOfYear
         rdf_term: http://www.w3.org/2006/time#monthOfYear
         rdf_type: uri
         title: Monthofyear
@@ -3028,10 +2966,9 @@ $defs:
         - type: integer
         - type: 'null'
         default:
-        description: The topological dimension of this geometric object, which 
-          must be less than or equal to the coordinate dimension. In 
-          non-homogeneous collections, this is the largest topological dimension
-          of the contained objects.
+        description: The topological dimension of this geometric object, which must
+          be less than or equal to the coordinate dimension. In non-homogeneous collections,
+          this is the largest topological dimension of the contained objects.
         rdf_term: http://www.opengis.net/ont/geosparql#dimension
         rdf_type: xsd:integer
         title: Dimension
@@ -3040,8 +2977,8 @@ $defs:
         - type: integer
         - type: 'null'
         default:
-        description: The number of measurements or axes needed to describe the 
-          position of this Geometry in a coordinate system.
+        description: The number of measurements or axes needed to describe the position
+          of this Geometry in a coordinate system.
         rdf_term: http://www.opengis.net/ont/geosparql#coordinateDimension
         rdf_type: xsd:integer
         title: Coordinatedimension
@@ -3050,8 +2987,8 @@ $defs:
         - type: integer
         - type: 'null'
         default:
-        description: The number of measurements or axes needed to describe the 
-          spatial position of this Geometry in a coordinate system.
+        description: The number of measurements or axes needed to describe the spatial
+          position of this Geometry in a coordinate system.
         rdf_term: http://www.opengis.net/ont/geosparql#spatialDimension
         rdf_type: xsd:integer
         title: Spatialdimension
@@ -3072,8 +3009,7 @@ $defs:
         - type: 'null'
         default:
         description: The spatial resolution of a Geometry in meters.
-        rdf_term: 
-          http://www.opengis.net/ont/geosparql#hasMetricSpatialResolution
+        rdf_term: http://www.opengis.net/ont/geosparql#hasMetricSpatialResolution
         rdf_type: xsd:double
         title: Hasmetricspatialresolution
       hasSpatialAccuracy:
@@ -3092,8 +3028,7 @@ $defs:
         - type: number
         - type: 'null'
         default:
-        description: The positional accuracy of the coordinates of a Geometry in
-          meters.
+        description: The positional accuracy of the coordinates of a Geometry in meters.
         rdf_term: http://www.opengis.net/ont/geosparql#hasMetricSpatialAccuracy
         rdf_type: xsd:double
         title: Hasmetricspatialaccuracy
@@ -3102,9 +3037,9 @@ $defs:
         - type: boolean
         - type: 'null'
         default:
-        description: (true) if this geometric object is the empty Geometry. If 
-          true, then this geometric object represents the empty point set for 
-          the coordinate space.
+        description: (true) if this geometric object is the empty Geometry. If true,
+          then this geometric object represents the empty point set for the coordinate
+          space.
         rdf_term: http://www.opengis.net/ont/geosparql#isEmpty
         rdf_type: xsd:boolean
         title: Isempty
@@ -3113,8 +3048,8 @@ $defs:
         - type: boolean
         - type: 'null'
         default:
-        description: (true) if this geometric object has no anomalous geometric 
-          points, such as self intersection or self tangency.
+        description: (true) if this geometric object has no anomalous geometric points,
+          such as self intersection or self tangency.
         rdf_term: http://www.opengis.net/ont/geosparql#isSimple
         rdf_type: xsd:boolean
         title: Issimple
@@ -3124,8 +3059,7 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
-        description: Connects a Geometry object with its text-based 
-          serialization.
+        description: Connects a Geometry object with its text-based serialization.
         rdf_term: http://www.opengis.net/ont/geosparql#hasSerialization
         rdf_type: rdfs_literal
         title: Hasserialization
@@ -3168,6 +3102,7 @@ $defs:
     $ontology:
     - https://xmlns.com/foaf/spec/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: foaf
     additionalProperties: false
     properties:
@@ -3182,8 +3117,7 @@ $defs:
         title: Name
         type: array
       identifier:
-        description: An unambiguous reference to the resource within a given 
-          context.
+        description: An unambiguous reference to the resource within a given context.
         items:
           anyOf:
           - type: string
@@ -3193,10 +3127,10 @@ $defs:
         title: Identifier
         type: array
       mbox:
-        description: 'A email address via which contact can be made. This property
+        description: 'An email address via which contact can be made. This property
           SHOULD be used to provide the email address of the Agent, specified using
-          fully qualified mailto: URI scheme [RFC6068].The email SHOULD be used to
-          establish a communication channel to the agent.'
+          the fully qualified mailto: URI scheme defined in RFC 6068. The email SHOULD
+          be used to establish a communication channel to the agent.'
         format: uri
         minLength: 1
         rdf_term: http://xmlns.com/foaf/0.1/mbox
@@ -3222,6 +3156,7 @@ $defs:
           type: array
         - type: 'null'
         default:
+        deprecated: true
         description: Spatial characteristics of the resource.
         rdf_term: http://purl.org/dc/terms/spatial
         rdf_type: uri
@@ -3232,8 +3167,9 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
+        deprecated: true
         description: A description of the publisher activities.
-        rdf_term: http://healthdataportal.eu/ns/health#publisherNote
+        rdf_term: http://healthdataportal.eu/ns/health#publishernote
         rdf_type: rdfs_literal
         title: Publisher Note
       publisher_type:
@@ -3243,8 +3179,9 @@ $defs:
           type: string
         - type: 'null'
         default:
+        deprecated: true
         description: A type of organisation that makes the Dataset available.
-        rdf_term: http://healthdataportal.eu/ns/health#publisherType
+        rdf_term: http://healthdataportal.eu/ns/health#publishertype
         rdf_type: uri
         title: Publisher Type
       type:
@@ -3265,19 +3202,86 @@ $defs:
     - homepage
     title: HRIAgent
     type: object
+  HRIColumn:
+    $IRI: http://www.w3.org/ns/csvw#Column
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      name:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: A technical name given to the Variable as it appears in the CSV
+          file.
+        rdf_term: http://www.w3.org/ns/csvw#name
+        rdf_type: rdfs_literal
+        title: Name
+      title:
+        description: A human-readable name given to the Variable.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://www.w3.org/ns/csvw#title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+      description:
+        description: Variable description.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/description
+        rdf_type: rdfs_literal
+        title: Description
+        type: array
+      datatype:
+        anyOf:
+        - type: string
+        - $ref: '#/$defs/LiteralField'
+        description: Specifies the expected datatype of the values in the column.
+        rdf_term: http://www.w3.org/ns/csvw#datatype
+        rdf_type: rdfs_literal
+        title: Datatype
+      property_url:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: 'null'
+        default:
+        description: A URI template used to define the RDF predicate associated with
+          the values in the column, relative to each row.
+        rdf_term: http://www.w3.org/ns/csvw#propertyUrl
+        rdf_type: uri
+        title: Property Url
+    required:
+    - name
+    - title
+    - description
+    - datatype
+    title: HRIColumn
+    type: object
   HRIDataset:
     $IRI: http://www.w3.org/ns/dcat#Dataset
     $namespace: http://www.w3.org/ns/dcat#
     $ontology:
     - https://www.w3.org/TR/vocab-dcat-3/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: dcat
     additionalProperties: false
     properties:
       access_rights:
         $ref: '#/$defs/AccessRights'
-        description: Information about who can access the resource or an 
-          indication of its security status.
+        description: Information about who can access the resource or an indication
+          of its security status.
         rdf_term: http://purl.org/dc/terms/accessRights
         rdf_type: uri
       conforms_to:
@@ -3289,8 +3293,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: An established standard to which the described resource 
-          conforms.
+        deprecated: true
+        description: An established standard to which the described resource conforms.
         rdf_term: http://purl.org/dc/terms/conformsTo
         rdf_type: uri
         title: Conforms To
@@ -3300,12 +3304,12 @@ $defs:
           minLength: 1
           type: string
         - $ref: '#/$defs/HRIVCard'
-        description: Relevant contact information for the cataloged resource.
+        description: Relevant contact information for the catalogued resource.
         rdf_term: http://www.w3.org/ns/dcat#contactPoint
         rdf_type: uri
         title: Contact Point
       creator:
-        description: The entity responsible for producing the resource.
+        description: An entity responsible for making the resource.
         items:
           anyOf:
           - format: uri
@@ -3335,8 +3339,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that is included either physically or 
-          logically in the described resource.
+        description: A related resource that is included either physically or logically
+          in the described resource.
         rdf_term: http://purl.org/dc/terms/hasPart
         rdf_type: uri
         title: Has Part
@@ -3345,16 +3349,15 @@ $defs:
         - $ref: '#/$defs/ODRLPolicy'
         - type: 'null'
         default:
-        description: An ODRL conformant policy expressing the rights associated 
-          with the resource.
+        description: An ODRL conformant policy expressing the rights associated with
+          the resource.
         rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
         rdf_type: uri
       identifier:
         anyOf:
         - type: string
         - $ref: '#/$defs/LiteralField'
-        description: An unambiguous reference to the resource within a given 
-          context.
+        description: An unambiguous reference to the resource within a given context.
         rdf_term: http://purl.org/dc/terms/identifier
         rdf_type: rdfs_literal
         title: Identifier
@@ -3367,8 +3370,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource that references, cites, or otherwise 
-          points to the described resource.
+        description: A related resource that references, cites, or otherwise points
+          to the described resource.
         rdf_term: http://purl.org/dc/terms/isReferencedBy
         rdf_type: uri
         title: Is Referenced By
@@ -3389,9 +3392,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A Web page that can be navigated to in a Web browser to 
-          gain access to the catalog, a dataset, its distributions and/or 
-          additional information.
+        description: A Web page that can be navigated to in a Web browser to gain
+          access to the catalog, a dataset, its distributions and/or additional information.
         rdf_term: http://www.w3.org/ns/dcat#landingPage
         rdf_type: uri
         title: Landing Page
@@ -3402,8 +3404,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A legal document under which the resource is made 
-          available.
+        description: A legal document under which the resource is made available.
         rdf_term: http://purl.org/dc/terms/license
         rdf_type: uri
         title: License
@@ -3416,10 +3417,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A language of the resource. This refers to the natural 
-          language used for textual metadata (i.e., titles, descriptions, etc.) 
-          of a cataloged resource (i.e., dataset or service) or the textual 
-          values of a dataset distribution
+        description: A language of the resource. This refers to the natural language
+          used for textual metadata (i.e., titles, descriptions, etc.) of a cataloged
+          resource (i.e., dataset or service) or the textual values of a dataset distribution
         rdf_term: http://purl.org/dc/terms/language
         rdf_type: uri
         title: Language
@@ -3432,8 +3432,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A resource with an unspecified relationship to the 
-          cataloged resource.
+        description: A resource with an unspecified relationship to the cataloged
+          resource.
         rdf_term: http://purl.org/dc/terms/relation
         rdf_type: uri
         title: Relation
@@ -3445,10 +3445,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Information about rights held in and over the distribution.
-          Recommended practice is to refer to a rights statement with a URI. If 
-          this is not possible or feasible, a literal value (name, label, or 
-          short text) may be provided.
+        description: Information about rights held in and over the distribution. Recommended
+          practice is to refer to a rights statement with a URI. If this is not possible
+          or feasible, a literal value (name, label, or short text) may be provided.
         rdf_term: http://purl.org/dc/terms/rights
         rdf_type: uri
         title: Rights
@@ -3463,8 +3462,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Link to a description of a relationship with another 
-          resource.
+        description: Link to a description of a relationship with another resource.
         rdf_term: http://www.w3.org/ns/dcat#qualifiedRelation
         rdf_type: uri
         title: Qualified Relation
@@ -3487,14 +3485,13 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Date of formal issuance (e.g., publication) of the 
-          resource.
+        description: Date of formal issuance (e.g., publication) of the resource.
         rdf_term: http://purl.org/dc/terms/issued
         rdf_type: datetime_literal
         title: Release Date
       theme:
-        description: A main category of the resource. A resource can have 
-          multiple themes.
+        description: A main category of the resource. A resource can have multiple
+          themes.
         items:
           $ref: '#/$defs/DatasetTheme'
         rdf_term: http://www.w3.org/ns/dcat#theme
@@ -3533,8 +3530,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Most recent date on which the resource was changed, updated
-          or modified.
+        description: Most recent date on which the resource was changed, updated or
+          modified.
         rdf_term: http://purl.org/dc/terms/modified
         rdf_type: datetime_literal
         title: Modification Date
@@ -3560,8 +3557,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This resource has a more specific, versioned resource with 
-          equivalent content [PAV].
+        description: This resource has a more specific, versioned resource with equivalent
+          content [PAV].
         rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
         rdf_type: uri
         title: Has Current Version
@@ -3575,7 +3572,7 @@ $defs:
         - type: 'null'
         default:
         description: This resource has a more specific, versioned resource
-        rdf_term: http://purl.org/dc/terms/hasVersion
+        rdf_term: http://www.w3.org/ns/dcat#hasVersion
         rdf_type: uri
         title: Has Version
       previous_version:
@@ -3596,8 +3593,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A related resource that is supplanted, displaced, or 
-          superseded by the described resource
+        description: A related resource that is supplanted, displaced, or superseded
+          by the described resource
         rdf_term: http://purl.org/dc/terms/replaces
         rdf_type: uri
         title: Replaces
@@ -3606,8 +3603,8 @@ $defs:
         - $ref: '#/$defs/DatasetStatus'
         - type: 'null'
         default:
-        description: The status of the Asset in the context of a particular 
-          workflow process.
+        description: The status of the Asset in the context of a particular workflow
+          process.
         rdf_term: http://www.w3.org/ns/adms#status
         rdf_type: uri
       version:
@@ -3629,8 +3626,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A description of changes between this version and the 
-          previous version of the resource [VOCAB-ADMS].
+        description: A description of changes between this version and the previous
+          version of the resource [VOCAB-ADMS].
         rdf_term: http://www.w3.org/ns/adms#versionNotes
         rdf_type: rdfs_literal
         title: Version Notes
@@ -3641,8 +3638,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The first resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The first resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#first
         rdf_type: uri
         title: First
@@ -3653,8 +3650,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The last resource in an ordered collection or series of 
-          resources, to which the current resource belongs.
+        description: The last resource in an ordered collection or series of resources,
+          to which the current resource belongs.
         rdf_term: http://www.w3.org/ns/dcat#last
         rdf_type: uri
         title: Last
@@ -3667,8 +3664,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The previous resource (before the current one) in an 
-          ordered collection or series of resources.
+        description: The previous resource (before the current one) in an ordered
+          collection or series of resources.
         rdf_term: http://www.w3.org/ns/dcat#prev
         rdf_type: uri
         title: Previous
@@ -3720,7 +3717,7 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The frequency at which a dataset is published.
+        description: The frequency with which items are added to a collection.
         rdf_term: http://purl.org/dc/terms/accrualPeriodicity
         rdf_type: uri
         title: Frequency
@@ -3746,8 +3743,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Minimum spatial separation resolvable in a dataset, 
-          measured in meters.
+        description: Minimum spatial separation resolvable in a dataset, measured
+          in meters.
         rdf_term: http://www.w3.org/ns/dcat#spatialResolutionInMeters
         rdf_type: xsd:decimal
         title: Spatial Resolution
@@ -3772,8 +3769,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: An activity that generated, or provides the business 
-          context for, the creation of the dataset.
+        description: An activity that generated, or provides the business context
+          for, the creation of the dataset.
         rdf_term: http://www.w3.org/ns/prov#wasGeneratedBy
         rdf_type: uri
         title: Was Generated By
@@ -3794,9 +3791,7 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Links a resource to an adms:Identifier class. Examples for 
-          secondary identifiers are MAST/ADS, DataCite, DOI, EZID or W3ID (if 
-          not used for the original identifier).
+        description: Links a resource to an adms:Identifier class.
         rdf_term: http://www.w3.org/ns/adms#identifier
         rdf_type: uri
         title: Other Identifier
@@ -3824,7 +3819,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: 'Coding systems in use (ex: ICD-10-CM, DGRs, SNOMED=CT, ...)'
+        deprecated: true
+        description: Health classifications and their codes associated with the dataset
         rdf_term: http://healthdataportal.eu/ns/health#hasCodeValues
         rdf_type: uri
         title: Code Values
@@ -3837,8 +3833,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Health classifications and their codes associated with the 
-          dataset
+        deprecated: true
+        description: Coding systems in use (e.g. ICD-10-CM, DGRs, SNOMED CT, ...)
         rdf_term: http://healthdataportal.eu/ns/health#hasCodingSystem
         rdf_type: uri
         title: Coding System
@@ -3864,6 +3860,7 @@ $defs:
           type: array
         - type: 'null'
         default:
+        deprecated: true
         description: A category of the Dataset or tag describing the Dataset.
         rdf_term: http://healthdataportal.eu/ns/health#healthTheme
         rdf_type: uri
@@ -3887,7 +3884,7 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
-        description: Maximum typical age of the population within the dataset.
+        description: Maximum typical age of the population within the dataset
         rdf_term: http://healthdataportal.eu/ns/health#maxTypicalAge
         rdf_type: xsd:nonNegativeInteger
         title: Maximum Typical Age
@@ -3980,8 +3977,8 @@ $defs:
         - $ref: '#/$defs/PeriodOfTime'
         - type: 'null'
         default:
-        description: A temporal period which the dataset is available for 
-          secondary use.
+        description: A temporal period during which the dataset is available for secondary
+          use.
         rdf_term: http://healthdataportal.eu/ns/health#retentionPeriod
         rdf_type: http://purl.org/dc/terms/PeriodOfTime
       sample:
@@ -4010,11 +4007,111 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A related resource from which the described resource is 
-          derived.
+        description: A related resource from which the described resource is derived.
         rdf_term: http://purl.org/dc/terms/source
         rdf_type: uri
         title: Source
+      alternative:
+        anyOf:
+        - items:
+            anyOf:
+            - type: string
+            - $ref: '#/$defs/LiteralField'
+          type: array
+        - type: 'null'
+        default:
+        description: An alternative name for the dataset.
+        rdf_term: http://purl.org/dc/terms/alternative
+        rdf_type: rdfs_literal
+        title: Alternative
+      provenance:
+        anyOf:
+        - items:
+            anyOf:
+            - $ref: '#/$defs/HRIProvenanceStatement'
+            - format: uri
+              minLength: 1
+              type: string
+          type: array
+        - type: 'null'
+        default:
+        description: A statement about the lineage of a Dataset.
+        rdf_term: http://purl.org/dc/terms/provenance
+        rdf_type: uri
+        title: Provenance
+      has_variables:
+        anyOf:
+        - items:
+            anyOf:
+            - $ref: '#/$defs/HRITableGroup'
+            - format: uri
+              minLength: 1
+              type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Links the Dataset to a CSVW TableGroup that provides a machine-readable
+          description of the data variables.
+        rdf_term: http://healthdataportal.eu/ns/health#hasVariables
+        rdf_type: uri
+        title: Has Variables
+      has_topic:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: 'In this context, the definition should be considered as: The
+          data domain(s) present in the Dataset.'
+        rdf_term: http://edamontology.org/has_topic
+        rdf_type: uri
+        title: Has Topic
+      measurement_technique:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: A technique, method or technology used in a Dataset.
+        rdf_term: https://schema.org/measurementTechnique
+        rdf_type: uri
+        title: Measurement Technique
+      health_condition_of_interest:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Relates a dataset to a SNOMED CT, ICD-10, ICD-11, or ORPHAcode
+          concept representing a disease, disorder, or other clinical condition that
+          the dataset concerns as a whole.
+        rdf_term: https://w3id.org/health-ri/metadata-vocabulary#healthConditionOfInterest
+        rdf_type: uri
+        title: Health Condition Of Interest
+      anatomical_location_covered:
+        anyOf:
+        - items:
+            format: uri
+            minLength: 1
+            type: string
+          type: array
+        - type: 'null'
+        default:
+        description: Relates a dataset to an anatomical class that is Anatomical structure
+          (SNOMED CT 91723000) or one of its subclasses, describing anatomical coverage
+          of the dataset as a whole at metadata or catalogue level.
+        rdf_term: https://w3id.org/health-ri/metadata-vocabulary#anatomicalLocationCovered
+        rdf_type: uri
+        title: Anatomical Location Covered
     required:
     - access_rights
     - contact_point
@@ -4028,12 +4125,138 @@ $defs:
     - applicable_legislation
     title: HRIDataset
     type: object
+  HRIProvenanceStatement:
+    $IRI: http://purl.org/dc/terms/ProvenanceStatement
+    $namespace: http://purl.org/dc/terms/
+    $ontology:
+    - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: dct
+    additionalProperties: false
+    properties:
+      label:
+        description: 'In this context, the definition should be considered as: A textual
+          statement describing the provenance of the Dataset, including information
+          about its origin, history, or activities involved in its creation or modification.'
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://www.w3.org/2000/01/rdf-schema#label
+        rdf_type: rdfs_literal
+        title: Label
+        type: array
+    required:
+    - label
+    title: HRIProvenanceStatement
+    type: object
+  HRITable:
+    $IRI: http://www.w3.org/ns/csvw#Table
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      url:
+        anyOf:
+        - format: uri
+          minLength: 1
+          type: string
+        - type: 'null'
+        default:
+        description: The URL of the CSV file to which this table refers.
+        rdf_term: http://www.w3.org/ns/csvw#url
+        rdf_type: uri
+        title: Url
+      title:
+        description: Table title.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+      keyword:
+        anyOf:
+        - items:
+            anyOf:
+            - type: string
+            - $ref: '#/$defs/LiteralField'
+          type: array
+        - type: 'null'
+        default:
+        description: A keyword or tag describing the table.
+        rdf_term: http://www.w3.org/ns/dcat#keyword
+        rdf_type: rdfs_literal
+        title: Keyword
+      column:
+        description: A variable (column) defines metadata about one field in the CSV
+          file.
+        items:
+          anyOf:
+          - format: uri
+            minLength: 1
+            type: string
+          - $ref: '#/$defs/HRIColumn'
+        rdf_term: http://www.w3.org/ns/csvw#column
+        rdf_type: uri
+        title: Column
+        type: array
+    required:
+    - title
+    - column
+    title: HRITable
+    type: object
+  HRITableGroup:
+    $IRI: http://www.w3.org/ns/csvw#TableGroup
+    $namespace: http://www.w3.org/ns/csvw#
+    $ontology:
+    - https://www.w3.org/ns/csvw
+    - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
+    $prefix: csvw
+    additionalProperties: false
+    properties:
+      table:
+        description: A table is a single CSV file within a CSVW Table Group.
+        items:
+          anyOf:
+          - format: uri
+            minLength: 1
+            type: string
+          - $ref: '#/$defs/HRITable'
+        rdf_term: http://www.w3.org/ns/csvw#table
+        rdf_type: uri
+        title: Table
+        type: array
+      title:
+        description: Table group title.
+        items:
+          anyOf:
+          - type: string
+          - $ref: '#/$defs/LiteralField'
+        rdf_term: http://purl.org/dc/terms/title
+        rdf_type: rdfs_literal
+        title: Title
+        type: array
+    required:
+    - table
+    - title
+    title: HRITableGroup
+    type: object
   HRIVCard:
     $IRI: http://www.w3.org/2006/vcard/ns#Kind
     $namespace: http://www.w3.org/2006/vcard/ns#
     $ontology:
     - https://www.w3.org/TR/vcard-rdf/
     - https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification
+    - https://w3id.org/health-ri/metadata/docs
     $prefix: v
     additionalProperties: false
     description: "The vCard class is equivalent to the new Kind class, which is the
@@ -4041,8 +4264,8 @@ $defs:
       Group)"
     properties:
       hasEmail:
-        description: To specify the electronic mail address for communication 
-          with the object.
+        description: To specify the electronic mail address for communication with
+          the object.
         format: uri
         minLength: 1
         rdf_term: http://www.w3.org/2006/vcard/ns#hasEmail
@@ -4053,6 +4276,8 @@ $defs:
         anyOf:
         - type: string
         - $ref: '#/$defs/LiteralField'
+        - type: 'null'
+        default:
         description: The formatted text corresponding to the name of the object.
         rdf_term: http://www.w3.org/2006/vcard/ns#fn
         rdf_type: rdfs_literal
@@ -4077,14 +4302,12 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: A webpage that either allows to make contact (e.g. a 
-          webform) or provides information on how to get in touch.
+        description: To specify a uniform resource locator associated with the object.
         rdf_term: http://www.w3.org/2006/vcard/ns#hasURL
         rdf_type: uri
         title: Contact Page
     required:
     - hasEmail
-    - formatted_name
     title: HRIVCard
     type: object
   Identifier:
@@ -4098,8 +4321,8 @@ $defs:
         anyOf:
         - type: string
         - $ref: '#/$defs/LiteralField'
-        description: A string that is an identifier in the context of the 
-          identifier scheme referenced by its datatype.
+        description: A string that is an identifier in the context of the identifier
+          scheme referenced by its datatype.
         rdf_term: http://www.w3.org/2004/02/skos/core#notation
         rdf_type: rdfs_literal
         title: Notation
@@ -4122,7 +4345,7 @@ $defs:
       : str, pydantic.AnyUrl Optional\n    datatype for literal value e.g. 'xsd:date'
       see https://www.w3.org/TR/xmlschema-2/#built-in-datatypes\nlanguage : str Optional\n\
       \    RFC 3066 language tag, see https://datatracker.ietf.org/doc/html/rfc3066.html,
-      and also IANA-administrated \n    namespace of language tags: https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry\n\
+      and also IANA-administrated \n    namespace of language tags: https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry\n
       value : str\n    literal value\neither datatype or language, or none of these
       two attributes should be provided \nas per http://www.w3.org/TR/rdf-concepts/#section-Graph-Literal"
     properties:
@@ -4134,8 +4357,7 @@ $defs:
         - type: string
         - type: 'null'
         default:
-        description: datatype,see 
-          https://www.w3.org/TR/xmlschema-2/#built-in-datatypes
+        description: datatype,see https://www.w3.org/TR/xmlschema-2/#built-in-datatypes
         title: Datatype
       language:
         anyOf:
@@ -4170,8 +4392,7 @@ $defs:
         - locn
         - http://www.w3.org/ns/locn#
         default:
-        description: Associates a spatial thing [SDW-BP] with a corresponding 
-          geometry.
+        description: Associates a spatial thing [SDW-BP] with a corresponding geometry.
         rdf_term: http://www.w3.org/ns/locn#geometry
         rdf_type: geosparql:wktLiteral
         title: Geometry
@@ -4190,8 +4411,7 @@ $defs:
         - $ref: '#/$defs/LiteralField'
         - type: 'null'
         default:
-        description: The geographic center (centroid) of a spatial thing 
-          [SDW-BP].
+        description: The geographic center (centroid) of a spatial thing [SDW-BP].
         rdf_term: http://www.w3.org/ns/dcat#centroid
         rdf_type: geosparql:wktLiteral
     title: http://purl.org/dc/terms/Location
@@ -4258,8 +4478,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relates a (child) policy to another (parent) policy from 
-          which terms are inherited.
+        description: Relates a (child) policy to another (parent) policy from which
+          terms are inherited.
         rdf_term: http://www.w3.org/ns/odrl/2/inheritFrom
         rdf_type: uri
         title: Inheritfrom
@@ -4272,8 +4492,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The identifier(s) of an ODRL Profile that the Policy 
-          conforms to.
+        description: The identifier(s) of an ODRL Profile that the Policy conforms
+          to.
         rdf_term: http://www.w3.org/ns/odrl/2/profile
         rdf_type: uri
         title: Profile
@@ -4312,8 +4532,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Relation is an abstract property which creates an explicit 
-          link between an Action and an Asset.
+        description: Relation is an abstract property which creates an explicit link
+          between an Action and an Asset.
         rdf_term: http://www.w3.org/ns/odrl/2/relation
         rdf_type: uri
         title: Relation
@@ -4326,8 +4546,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The target property indicates the Asset that is the primary
-          subject to which the Rule action directly applies.
+        description: The target property indicates the Asset that is the primary subject
+          to which the Rule action directly applies.
         rdf_term: http://www.w3.org/ns/odrl/2/target
         rdf_type: uri
         title: Target
@@ -4340,9 +4560,9 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: Function is an abstract property whose sub-properties 
-          define the functional roles which may be fulfilled by a party in 
-          relation to a Rule.
+        description: Function is an abstract property whose sub-properties define
+          the functional roles which may be fulfilled by a party in relation to a
+          Rule.
         rdf_term: http://www.w3.org/ns/odrl/2/function
         rdf_type: uri
         title: Function
@@ -4355,8 +4575,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The operation relating to the Asset for which the Rule is 
-          being subjected.
+        description: The operation relating to the Asset for which the Rule is being
+          subjected.
         rdf_term: http://www.w3.org/ns/odrl/2/action
         rdf_type: uri
         title: Action
@@ -4467,8 +4687,8 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The object of the relationship is a resource that is a body
-          of the Annotation.
+        description: The object of the relationship is a resource that is a body of
+          the Annotation.
         rdf_term: http://www.w3.org/ns/oa#hasBody
         rdf_type: uri
         title: Body
@@ -4476,8 +4696,7 @@ $defs:
     type: object
   RDFModel:
     additionalProperties: false
-    description: Base class for creating pydantic models convertible to RDF 
-      graph
+    description: Base class for creating pydantic models convertible to RDF graph
     properties: {}
     title: RDFModel
     type: object
@@ -4489,8 +4708,8 @@ $defs:
     additionalProperties: false
     properties:
       had_role:
-        description: The function of an entity or agent with respect to another 
-          entity or resource.
+        description: The function of an entity or agent with respect to another entity
+          or resource.
         items:
           format: uri
           minLength: 1
@@ -4533,11 +4752,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The prov:entity property references an prov:Entity which 
-          influenced a resource. This property applies to an 
-          prov:EntityInfluence, which is given by a subproperty of 
-          prov:qualifiedInfluence from the influenced prov:Entity, prov:Activity
-          or prov:Agent.
+        description: The prov:entity property references an prov:Entity which influenced
+          a resource. This property applies to an prov:EntityInfluence, which is given
+          by a subproperty of prov:qualifiedInfluence from the influenced prov:Entity,
+          prov:Activity or prov:Agent.
         rdf_term: http://www.w3.org/ns/prov#Entity
         rdf_type: uri
         title: Entity
@@ -4548,9 +4766,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A role is the function of an entity or agent with respect 
-          to an activity, in the context of a usage, generation, invalidation, 
-          association, start, and end.
+        description: A role is the function of an entity or agent with respect to
+          an activity, in the context of a usage, generation, invalidation, association,
+          start, and end.
         rdf_term: http://www.w3.org/ns/prov#hadRole
         rdf_type: uri
         title: Hadrole
@@ -4561,10 +4779,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: This property is used as part of the qualified influence 
-          pattern. Subclasses of prov:Influence use these subproperties to 
-          reference the resource (Entity, Agent, or Activity) whose influence is
-          being qualified.
+        description: This property is used as part of the qualified influence pattern.
+          Subclasses of prov:Influence use these subproperties to reference the resource
+          (Entity, Agent, or Activity) whose influence is being qualified.
         rdf_term: http://www.w3.org/ns/prov#influencer
         rdf_type: uri
         title: Influencer
@@ -4575,9 +4792,9 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: An activity is something that occurs over a period of time 
-          and acts upon or with entities; it may include consuming, processing, 
-          transforming, modifying, relocating, using, or generating entities.
+        description: An activity is something that occurs over a period of time and
+          acts upon or with entities; it may include consuming, processing, transforming,
+          modifying, relocating, using, or generating entities.
         rdf_term: http://www.w3.org/ns/prov#hadActivity
         rdf_type: uri
         title: Hadactivity
@@ -4587,12 +4804,11 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: The PROV data model is implicitly based on a notion of 
-          instantaneous events (or just events), that mark transitions in the 
-          world. Events include generation, usage, or invalidation of entities, 
-          as well as starting or ending of activities. This notion of event is 
-          not first-class in the data model, but it is useful for explaining its
-          other concepts and its semantics.
+        description: The PROV data model is implicitly based on a notion of instantaneous
+          events (or just events), that mark transitions in the world. Events include
+          generation, usage, or invalidation of entities, as well as starting or ending
+          of activities. This notion of event is not first-class in the data model,
+          but it is useful for explaining its other concepts and its semantics.
         rdf_term: http://www.w3.org/ns/prov#InstantaneousEvent
         rdf_type: xsd:dateTime
         title: Attime
@@ -4603,11 +4819,10 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: A location can be an identifiable geographic place (ISO 
-          19112), but it can also be a non-geographic place such as a directory,
-          row, or column. As such, there are numerous ways in which location can
-          be expressed, such as by a coordinate, address, landmark, and so 
-          forth.
+        description: A location can be an identifiable geographic place (ISO 19112),
+          but it can also be a non-geographic place such as a directory, row, or column.
+          As such, there are numerous ways in which location can be expressed, such
+          as by a coordinate, address, landmark, and so forth.
         rdf_term: http://www.w3.org/ns/prov#atLocation
         rdf_type: uri
         title: Atlocation
@@ -4646,8 +4861,7 @@ $defs:
         - type: 'null'
         default:
         deprecated: true
-        description: (deprecated) Position of an instant, expressed using 
-          xsd:dateTime
+        description: (deprecated) Position of an instant, expressed using xsd:dateTime
         rdf_term: http://www.w3.org/2006/time#inXSDDateTime
         rdf_type: xsd:dateTime
         title: Inxsddatetime
@@ -4657,15 +4871,14 @@ $defs:
           type: string
         - type: 'null'
         default:
-        description: Position of an instant, expressed using xsd:dateTimeStamp, 
-          in which the time-zone field is mandatory
+        description: Position of an instant, expressed using xsd:dateTimeStamp, in
+          which the time-zone field is mandatory
         rdf_term: http://www.w3.org/2006/time#inXSDDateTimeStamp
         rdf_type: xsd:dateTimeStamp
         title: Inxsddatetimestamp
       inXSDgYear:
         anyOf:
-        - pattern: 
-            -?([1-9][0-9]{3,}|0[0-9]{3})(Z|(\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?
+        - pattern: -?([1-9][0-9]{3,}|0[0-9]{3})(Z|(\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?
           type: string
         - type: 'null'
         default:
@@ -4689,8 +4902,8 @@ $defs:
         - $ref: '#/$defs/TimePosition'
         - type: 'null'
         default:
-        description: Position of an instant, expressed as a temporal coordinate 
-          or nominal val
+        description: Position of an instant, expressed as a temporal coordinate or
+          nominal val
         rdf_term: http://www.w3.org/2006/time#inTimePosition
         rdf_type: http://www.w3.org/2006/time#TimePosition
       inDateTime:
@@ -4698,8 +4911,7 @@ $defs:
         - $ref: '#/$defs/GeneralDateTimeDescription'
         - type: 'null'
         default:
-        description: Position of an instant, expressed using a structured 
-          description
+        description: Position of an instant, expressed using a structured description
         rdf_term: http://www.w3.org/2006/time#inDateTime
         rdf_type: http://www.w3.org/2006/time#GeneralDateTimeDescription
     title: TimeInstant
@@ -4719,8 +4931,8 @@ $defs:
         - type: string
         - type: 'null'
         default:
-        description: The (nominal) value indicating temporal position in an 
-          ordinal reference system
+        description: The (nominal) value indicating temporal position in an ordinal
+          reference system
         rdf_term: http://www.w3.org/2006/time#nominalPosition
         rdf_type: xsd:string
         title: Nominalposition
@@ -4729,14 +4941,14 @@ $defs:
         - type: number
         - type: 'null'
         default:
-        description: The (numeric) value indicating position within a temporal 
-          coordinate system
+        description: The (numeric) value indicating position within a temporal coordinate
+          system
         rdf_term: http://www.w3.org/2006/time#numericPosition
         rdf_type: xsd:decimal
         title: Numericposition
       hasTRS:
-        description: The temporal reference system used by a temporal position 
-          or extent description
+        description: The temporal reference system used by a temporal position or
+          extent description
         format: uri
         minLength: 1
         rdf_term: http://www.w3.org/2006/time#hasTRS
@@ -4779,8 +4991,8 @@ $defs:
           type: array
         - type: 'null'
         default:
-        description: The full name of the object (as a single string). This is 
-          the only mandatory property.
+        description: The full name of the object (as a single string). This is the
+          only mandatory property.
         rdf_term: http://www.w3.org/2006/vcard/ns#fn
         rdf_type: rdfs_literal
         title: Formatted Name
@@ -4798,15 +5010,17 @@ $defs:
     title: VCard
     type: object
 $namespace: http://www.w3.org/ns/dcat#
-$ontology: https://www.w3.org/TR/vocab-dcat-3/
+$ontology:
+- https://www.w3.org/TR/vocab-dcat-3/
+- https://w3id.org/health-ri/metadata/docs
 $prefix: dcat
 additionalProperties: false
-description: A collection of operations that provides access to one or more 
-  datasets or data processing functions.
+description: A collection of operations that provides access to one or more datasets
+  or data processing functions.
 properties:
   access_rights:
     $ref: '#/$defs/AccessRights'
-    description: Information about who access the resource or an indication of 
+    description: Information about who can access the resource or an indication of
       its security status.
     rdf_term: http://purl.org/dc/terms/accessRights
     rdf_type: uri
@@ -4817,8 +5031,7 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: An established standard to which the described resource 
-      conforms.
+    description: An established standard to which the described resource conforms.
     rdf_term: http://purl.org/dc/terms/conformsTo
     rdf_type: uri
     title: Conforms To
@@ -4828,7 +5041,7 @@ properties:
       minLength: 1
       type: string
     - $ref: '#/$defs/HRIVCard'
-    description: Relevant contact information for the cataloged resource.
+    description: Relevant contact information for the catalogued resource.
     rdf_term: http://www.w3.org/ns/dcat#contactPoint
     rdf_type: uri
     title: Contact Point
@@ -4843,6 +5056,7 @@ properties:
       type: array
     - type: 'null'
     default:
+    deprecated: true
     description: An entity responsible for making the resource.
     rdf_term: http://purl.org/dc/terms/creator
     rdf_type: uri
@@ -4866,8 +5080,8 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A related resource that is included either physically or 
-      logically in the described resource.
+    description: A related resource that is included either physically or logically
+      in the described resource.
     rdf_term: http://purl.org/dc/terms/hasPart
     rdf_type: uri
     title: Has Part
@@ -4876,16 +5090,15 @@ properties:
     - $ref: '#/$defs/ODRLPolicy'
     - type: 'null'
     default:
-    description: An ODRL conformant policy expressing the rights associated with
-      the resource.
+    description: An ODRL conformant policy expressing the rights associated with the
+      resource.
     rdf_term: http://www.w3.org/ns/odrl/2/hasPolicy
     rdf_type: uri
   identifier:
     anyOf:
     - type: string
     - $ref: '#/$defs/LiteralField'
-    description: An unambiguous reference to the resource within a given 
-      context.
+    description: An unambiguous reference to the resource within a given context.
     rdf_term: http://purl.org/dc/terms/identifier
     rdf_type: rdfs_literal
     title: Identifier
@@ -4898,8 +5111,8 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A related resource, such as a publication, that references, 
-      cites, or otherwise points to the cataloged resource.
+    description: A related resource, such as a publication, that references, cites,
+      or otherwise points to the cataloged resource.
     rdf_term: http://purl.org/dc/terms/isReferencedBy
     rdf_type: uri
     title: Is Referenced By
@@ -4923,9 +5136,8 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A Web page that can be navigated to in a Web browser to gain 
-      access to the catalog, a dataset, its distributions and/or additional 
-      information.
+    description: A Web page that can be navigated to in a Web browser to gain access
+      to the catalog, a dataset, its distributions and/or additional information.
     rdf_term: http://www.w3.org/ns/dcat#landingPage
     rdf_type: uri
     title: Landing Page
@@ -4935,8 +5147,8 @@ properties:
       minLength: 1
       type: string
     - $ref: '#/$defs/GeonovumLicences'
-    description: A legal document giving official permission to do something 
-      with the resource.
+    description: A legal document giving official permission to do something with
+      the resource.
     rdf_term: http://purl.org/dc/terms/license
     rdf_type: uri
     title: License
@@ -4949,10 +5161,9 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A language of the resource. This refers to the natural language
-      used for textual metadata (i.e., titles, descriptions, etc.) of a 
-      cataloged resource (i.e., dataset or service) or the textual values of a 
-      dataset distribution
+    description: A language of the resource. This refers to the natural language used
+      for textual metadata (i.e., titles, descriptions, etc.) of a cataloged resource
+      (i.e., dataset or service) or the textual values of a dataset distribution
     rdf_term: http://purl.org/dc/terms/language
     rdf_type: uri
     title: Language
@@ -4965,8 +5176,7 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A resource with an unspecified relationship to the cataloged 
-      resource.
+    description: A resource with an unspecified relationship to the cataloged resource.
     rdf_term: http://purl.org/dc/terms/relation
     rdf_type: uri
     title: Relation
@@ -5002,7 +5212,7 @@ properties:
       minLength: 1
       type: string
     - $ref: '#/$defs/HRIAgent'
-    description: The entity responsible for making the resource available.
+    description: An entity responsible for making the resource available.
     rdf_term: http://purl.org/dc/terms/publisher
     rdf_type: uri
     title: Publisher
@@ -5020,8 +5230,7 @@ properties:
     rdf_type: datetime_literal
     title: Release Date
   theme:
-    description: A main category of the resource. A resource can have multiple 
-      themes.
+    description: A main category of the resource. A resource can have multiple themes.
     items:
       $ref: '#/$defs/DatasetTheme'
     rdf_term: http://www.w3.org/ns/dcat#theme
@@ -5060,8 +5269,7 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: Most recent date on which the resource was changed, updated or 
-      modified.
+    description: Most recent date on which the resource was changed, updated or modified.
     rdf_term: http://purl.org/dc/terms/modified
     rdf_type: datetime_literal
     title: Modification Date
@@ -5074,8 +5282,7 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: Link to an Agent having some form of responsibility for the 
-      resource
+    description: Link to an Agent having some form of responsibility for the resource
     rdf_term: http://www.w3.org/ns/prov#qualifiedAttribution
     rdf_type: uri
     title: Qualified Attribution
@@ -5086,8 +5293,8 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: This resource has a more specific, versioned resource with 
-      equivalent content [PAV].
+    description: This resource has a more specific, versioned resource with equivalent
+      content [PAV].
     rdf_term: http://www.w3.org/ns/dcat#hasCurrentVersion
     rdf_type: uri
     title: Has Current Version
@@ -5101,7 +5308,7 @@ properties:
     - type: 'null'
     default:
     description: This resource has a more specific, versioned resource
-    rdf_term: http://purl.org/dc/terms/hasVersion
+    rdf_term: http://www.w3.org/ns/dcat#hasVersion
     rdf_type: uri
     title: Has Version
   previous_version:
@@ -5122,8 +5329,8 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: A related resource that is supplanted, displaced, or superseded
-      by the described resource
+    description: A related resource that is supplanted, displaced, or superseded by
+      the described resource
     rdf_term: http://purl.org/dc/terms/replaces
     rdf_type: uri
     title: Replaces
@@ -5132,8 +5339,8 @@ properties:
     - $ref: '#/$defs/Status'
     - type: 'null'
     default:
-    description: The status of the resource in the context of a particular 
-      workflow process [VOCAB-ADMS].
+    description: The status of the resource in the context of a particular workflow
+      process [VOCAB-ADMS].
     rdf_term: http://www.w3.org/ns/adms#status
     rdf_type: uri
   version:
@@ -5155,8 +5362,8 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A description of changes between this version and the previous 
-      version of the resource [VOCAB-ADMS].
+    description: A description of changes between this version and the previous version
+      of the resource [VOCAB-ADMS].
     rdf_term: http://www.w3.org/ns/adms#versionNotes
     rdf_type: rdfs_literal
     title: Version Notes
@@ -5167,8 +5374,8 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: The first resource in an ordered collection or series of 
-      resources, to which the current resource belongs.
+    description: The first resource in an ordered collection or series of resources,
+      to which the current resource belongs.
     rdf_term: http://www.w3.org/ns/dcat#first
     rdf_type: uri
     title: First
@@ -5179,8 +5386,8 @@ properties:
       type: string
     - type: 'null'
     default:
-    description: The last resource in an ordered collection or series of 
-      resources, to which the current resource belongs.
+    description: The last resource in an ordered collection or series of resources,
+      to which the current resource belongs.
     rdf_term: http://www.w3.org/ns/dcat#last
     rdf_type: uri
     title: Last
@@ -5193,8 +5400,8 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: The previous resource (before the current one) in an ordered 
-      collection or series of resources.
+    description: The previous resource (before the current one) in an ordered collection
+      or series of resources.
     rdf_term: http://www.w3.org/ns/dcat#prev
     rdf_type: uri
     title: Previous
@@ -5225,8 +5432,8 @@ properties:
     rdf_type: uri
     title: Geographical Coverage
   endpoint_description:
-    description: A description of the services available via the end-points, 
-      including their operations, parameters etc.
+    description: A description of the services available via the endpoints, including
+      their operations, parameters, etc.
     format: uri
     minLength: 1
     rdf_term: http://www.w3.org/ns/dcat#endpointDescription
@@ -5234,8 +5441,8 @@ properties:
     title: Endpoint Description
     type: string
   endpoint_url:
-    description: The root location or primary endpoint of the service (a 
-      Web-resolvable IRI).
+    description: The root location or primary endpoint of the service (a Web-resolvable
+      IRI).
     format: uri
     minLength: 1
     rdf_term: http://www.w3.org/ns/dcat#endpointURL
@@ -5279,8 +5486,7 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: An established standard to which the described resource 
-      conforms.
+    description: An established standard to which the described resource conforms.
     rdf_term: http://purl.org/dc/terms/conformsTo
     rdf_type: uri
     title: Application Profile
@@ -5293,8 +5499,7 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: The file format, physical medium, or dimensions of the 
-      resource.
+    description: The file format, physical medium, or dimensions of the resource.
     rdf_term: http://purl.org/dc/terms/format
     rdf_type: uri
     title: Format
@@ -5307,8 +5512,7 @@ properties:
       type: array
     - type: 'null'
     default:
-    description: A data category defined in the High Value Dataset Implementing 
-      Regulation.
+    description: A data category defined in the High Value Dataset Implementing Regulation.
     rdf_term: http://data.europa.eu/r5r/hvdCategory
     rdf_type: uri
     title: Hvd Category

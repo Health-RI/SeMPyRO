@@ -31,6 +31,7 @@ class HRICatalog(DCATCatalog):
             "$ontology": [
                 "https://www.w3.org/TR/vocab-dcat-3/",
                 "https://health-ri.atlassian.net/wiki/spaces/FSD/pages/121110529/Core+Metadata+Schema+Specification",
+                "https://w3id.org/health-ri/metadata/docs",
             ],
             "$namespace": str(DCAT),
             "$IRI": DCAT.Catalog,
@@ -46,22 +47,21 @@ class HRICatalog(DCATCatalog):
     )
     creator: Optional[List[Union[AnyHttpUrl, HRIAgent]]] = Field(
         default=None,
-        description="The entity responsible for producing the resource. Resources of type foaf:Agent are "
-                    "recommended as values for this property.",
+        description="An entity responsible for making the resource.",
         json_schema_extra={
             "rdf_term": DCTERMS.creator,
             "rdf_type": "uri",
         },
     )
     contact_point: Union[AnyHttpUrl, HRIVCard] = Field(
-        description="Relevant contact information for the cataloged resource.",
+        description="Relevant contact information for the catalogued resource.",
         json_schema_extra={
             "rdf_term": DCAT.contactPoint,
             "rdf_type": "uri",
         },
     )
     dataset: List[Union[AnyHttpUrl, DCATDataset]] = Field(
-        description="A dataset that is listed in the catalog.",
+        description="A dataset that is listed in the catalogue.",
         json_schema_extra={
             "rdf_term": DCAT.dataset,
             "rdf_type": "uri",
@@ -69,7 +69,7 @@ class HRICatalog(DCATCatalog):
     )
     service: Optional[List[Union[AnyHttpUrl, HRIDataService]]] = Field(
         default=None,
-        description="A service that is listed in the catalog.",
+        description="A service that is listed in the catalogue.",
         json_schema_extra={
             "rdf_term": DCAT.service,
             "rdf_type": "uri",
@@ -77,7 +77,7 @@ class HRICatalog(DCATCatalog):
     )
     catalog: Optional[List[AnyHttpUrl]] = Field(
         default=None,
-        description="A catalog that is listed in the catalog. HRI recommended",
+        description="A catalogue that is listed in the catalogue.",
         json_schema_extra={
             "rdf_term": DCAT.catalog,
             "rdf_type": "uri",
