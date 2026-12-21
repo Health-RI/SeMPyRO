@@ -9,58 +9,39 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 - feat: update SeMPyRO to Health-RI metadata model v2.1.0 (#149) by @Alexander Harms in 8f0a6b0
-
-
-### Changed
-- build(deps): bump SonarSource/sonarqube-scan-action from 8 to 9 (#155) by @dependabot[bot] in 433aa51
-- build(deps): bump actions/setup-python from 6 to 7 (#150) by @dependabot[bot] in 9caf5e4
-- build(deps): bump pypa/gh-action-pypi-publish from 1.14.0 to 1.14.3 by @dependabot[bot] in e901f06
-- build(deps): bump pydantic from 2.13.4 to 2.13.5 by @dependabot[bot] in 955526a
-- docs: add CITATION.cff and validation workflow (#141) by @kburger in f56cca4
-- build(deps): update pydantic requirement from ~=2.13.0 to >=2.13,<2.15 by @dependabot[bot] in 7be6139
-- Add uv package ecosystem to Dependabot config by @Quinten in c426f06
-- build(deps): bump actions/setup-python from 6 to 7 by @dependabot[bot] in bae1c7a
-- Change sempyro classes to inherit from DCAT by @Quinten in 4b7e047
-- test: add regression test for constructing models with None via kwargs by @kburger in 7ecbd58
-- chore: regenerate model schema snapshots for Optional[] fields by @kburger in 8aef231
-- release: bump version to 2.2.0 by @kburger in e77f10f
-- test: add regression test for constructing models with None via kwargs by @kburger in 815bd75
-- chore: regenerate model schema snapshots for Optional[] fields by @kburger in 8c0ea92
-- build(deps): bump actions/checkout from 6 to 7 by @dependabot[bot] in 0740f6e
-- build(deps): bump SonarSource/sonarqube-scan-action from 7 to 8 by @dependabot[bot] in f520261
-- Create uv.lock by @Quinten in 0e5a2a3
-- Update pyproject.toml by @Quinten in 20e40ac
-- Bump pydantic, update test matrix and schema by @Quinten in 149ec91
-- build(deps): bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.0 by @dependabot[bot] in b301422
-
-
-### Fixed
-- fix: updated uv.lock by @Alexander Harms in ab9c0eb
-- Added pytest to dev dependency and fix test by @Quinten in fb754c8
-- fix: reserializes models with pydantic 2.13 by @Alexander Harms in 49deb59
-- fix: reserializes models by @Alexander Harms in 5265896
-- fix: reserializes the model files by @Alexander Harms in caa5caa
-- fix: make optional HEALTHDCATAP fields accept None by @Alexander Harms in 61a0514
-- fix: change rendered model files by @Alexander Harms in 719ce2f
-- fix: add updated model files by @Alexander Harms in df3b98c
-- fix: typo in HRICatalog by @Alexander Harms in 9f80834
-- fix: wrap non-required fields in Optional[] to accept explicit None by @kburger in f9e3cc8
-- fix: wrap non-required fields in Optional[] to accept explicit None by @kburger in 8f7c534
-
-
-##  [v2.3.0] - Unreleased
-
-### Added
 - feat(hri_dcat): add `HRIColumn`, `HRITable`, `HRITableGroup` and `HRIProvenanceStatement` classes (Health-RI v2.1.0)
-- feat(namespaces): add `EDAM`, `HRI` and `SCHEMA` namespaces and `HEALTHDCATAP.hasVariables`
 - feat(hri_dcat): add `HRIActivity` and `HRIDistribution.availability`
+- feat(namespaces): add `EDAM`, `HRI` and `SCHEMA` namespaces and `HEALTHDCATAP.hasVariables`
 
 ### Changed
 - feat(hri_dcat): sync property descriptions with Health-RI v2.1.0
-- test(hri_dcat): check new classes against Health-RI v2.1.0 known good data
 - feat(hri_dcat): cardinality relaxed from required to optional (0..n) for `HRIDistribution` `format`, `rights` and `byte_size`, `HRIDatasetSeries.contact_point` and `HRIVCard.formatted_name` (Health-RI v2.1.0); code or schemas relying on these being required will behave differently
+- Change sempyro classes to inherit from DCAT by @Quinten in 4b7e047
+- test(hri_dcat): check new classes against Health-RI v2.1.0 known good data
+- test: add regression test for constructing models with None via kwargs by @kburger in 7ecbd58
+- chore: regenerate model schema snapshots for Optional[] fields by @kburger in 8aef231
+- docs: add CITATION.cff and validation workflow (#141) by @kburger in f56cca4
+- release: bump version to 2.2.0 by @kburger in e77f10f
+- Create uv.lock by @Quinten in 0e5a2a3
+- Update pyproject.toml by @Quinten in 20e40ac
+- Bump pydantic, update test matrix and schema by @Quinten in 149ec91
+- Add uv package ecosystem to Dependabot config by @Quinten in c426f06
+- build(deps): bump SonarSource/sonarqube-scan-action from 7 to 8, then to 9 (#155) by @dependabot[bot] in f520261, 433aa51
+- build(deps): bump actions/setup-python from 6 to 7 (#150) by @dependabot[bot] in bae1c7a, 9caf5e4
+- build(deps): bump actions/checkout from 6 to 7 by @dependabot[bot] in 0740f6e
+- build(deps): bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.3 by @dependabot[bot] in b301422, e901f06
+- build(deps): bump pydantic from 2.13.4 to 2.13.5 by @dependabot[bot] in 955526a
+- build(deps): update pydantic requirement from ~=2.13.0 to >=2.13,<2.15 by @dependabot[bot] in 7be6139
+
+### Fixed
 - fix(dcat): `has_version` now emits `dcat:hasVersion` instead of `dct:hasVersion`
 - fix(hri_dcat): `HRIAgent.publisher_note` and `publisher_type` now emit the lowercase `healthdcatap:publishernote` and `healthdcatap:publishertype` predicates
+- fix: wrap non-required fields in Optional[] to accept explicit None by @kburger in f9e3cc8, 8f7c534
+- fix: make optional HEALTHDCATAP fields accept None by @Alexander Harms in 61a0514
+- fix: typo in HRICatalog by @Alexander Harms in 9f80834
+- fix: reserializes model files (pydantic 2.13) and updates rendered model files by @Alexander Harms in 49deb59, 5265896, caa5caa, 719ce2f, df3b98c
+- fix: updated uv.lock by @Alexander Harms in ab9c0eb
+- Added pytest to dev dependency and fix test by @Quinten in fb754c8
 
 ### Deprecated
 Per Health-RI v2.1.0, to be removed or changed in the next major release:
