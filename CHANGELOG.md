@@ -5,6 +5,49 @@ All notable changes to this project will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [v2.3.0] - 2026-12-21
+
+### Added
+- feat: update SeMPyRO to Health-RI metadata model v2.1.0 (#149) by @Alexander Harms in 8f0a6b0
+
+
+### Changed
+- build(deps): bump SonarSource/sonarqube-scan-action from 8 to 9 (#155) by @dependabot[bot] in 433aa51
+- build(deps): bump actions/setup-python from 6 to 7 (#150) by @dependabot[bot] in 9caf5e4
+- build(deps): bump pypa/gh-action-pypi-publish from 1.14.0 to 1.14.3 by @dependabot[bot] in e901f06
+- build(deps): bump pydantic from 2.13.4 to 2.13.5 by @dependabot[bot] in 955526a
+- docs: add CITATION.cff and validation workflow (#141) by @kburger in f56cca4
+- build(deps): update pydantic requirement from ~=2.13.0 to >=2.13,<2.15 by @dependabot[bot] in 7be6139
+- Add uv package ecosystem to Dependabot config by @Quinten in c426f06
+- build(deps): bump actions/setup-python from 6 to 7 by @dependabot[bot] in bae1c7a
+- Change sempyro classes to inherit from DCAT by @Quinten in 4b7e047
+- test: add regression test for constructing models with None via kwargs by @kburger in 7ecbd58
+- chore: regenerate model schema snapshots for Optional[] fields by @kburger in 8aef231
+- release: bump version to 2.2.0 by @kburger in e77f10f
+- test: add regression test for constructing models with None via kwargs by @kburger in 815bd75
+- chore: regenerate model schema snapshots for Optional[] fields by @kburger in 8c0ea92
+- build(deps): bump actions/checkout from 6 to 7 by @dependabot[bot] in 0740f6e
+- build(deps): bump SonarSource/sonarqube-scan-action from 7 to 8 by @dependabot[bot] in f520261
+- Create uv.lock by @Quinten in 0e5a2a3
+- Update pyproject.toml by @Quinten in 20e40ac
+- Bump pydantic, update test matrix and schema by @Quinten in 149ec91
+- build(deps): bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.0 by @dependabot[bot] in b301422
+
+
+### Fixed
+- fix: updated uv.lock by @Alexander Harms in ab9c0eb
+- Added pytest to dev dependency and fix test by @Quinten in fb754c8
+- fix: reserializes models with pydantic 2.13 by @Alexander Harms in 49deb59
+- fix: reserializes models by @Alexander Harms in 5265896
+- fix: reserializes the model files by @Alexander Harms in caa5caa
+- fix: make optional HEALTHDCATAP fields accept None by @Alexander Harms in 61a0514
+- fix: change rendered model files by @Alexander Harms in 719ce2f
+- fix: add updated model files by @Alexander Harms in df3b98c
+- fix: typo in HRICatalog by @Alexander Harms in 9f80834
+- fix: wrap non-required fields in Optional[] to accept explicit None by @kburger in f9e3cc8
+- fix: wrap non-required fields in Optional[] to accept explicit None by @kburger in 8f7c534
+
+
 ##  [v2.3.0] - Unreleased
 
 ### Added
